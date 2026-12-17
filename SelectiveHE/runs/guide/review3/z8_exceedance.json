@@ -1,0 +1,17 @@
+{
+ "evidence": "EMPIRICAL_HE, DIAG; warm validation campaigns (scores of Y3); test splits not opened",
+ "source": "runs/guide/review2/analyses_part1.json y3",
+ "fast": {
+  "scores": 9920,
+  "exceedances": 0,
+  "cp95_upper": 0.0003717937157775598,
+  "max_over_eta": 0.015021666185930371
+ },
+ "precise": {
+  "scores": 9920,
+  "exceedances": 0,
+  "cp95_upper": 0.0003717937157775598,
+  "max_over_eta": 0.032798733562231064
+ },
+ "note": "scores within one execution share noise; independence not assumed valid"
+}

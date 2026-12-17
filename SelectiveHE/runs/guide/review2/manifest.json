@@ -1,0 +1,32 @@
+{
+ "round": 2,
+ "date": "2026-12-02",
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_kb": 131082008,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "preregistration": "notes/review_round_2_preregistration.md",
+ "preregistration_sha256": "e027067ae9ac75ddd57fa9fffe6a9d26aee4571461d7ea87f3ab2e794d10fb26",
+ "data_roles": "train/dev/val only, or frozen aggregates; test splits not opened",
+ "scripts": {
+  "analysis/review2_analyses.py": "8f5d6ceb56e718d9443c99fe0e2c6d141cbbb81644b0c5d7e3f4027230f9e235",
+  "analysis/stage4_des.py": "78462ef90432170328567062d10cd247a44e15edcaada60e63e6688d2e3de37e",
+  "analysis/stage4_live.py": "4d5dcaa67ca218583fa73682fc07f93ac437d77c67aabb34c7a51e8fb20bbad3"
+ },
+ "outputs": {
+  "analyses_part1.json": "7dfa9a582734c49a572f2ac2947baa6279d60112463820a98c2ce719c6af1d5d",
+  "analyses_part2.json": "51cb371272441d2081fd558c647af4b73f995de2cb36f5e5111d275d288c8774",
+  "des/des_grid_W0.json": "ffa87647c64dd5e4d09ec3c0e97817c0cf86f6448fd5fb2aa82db248f1c9c150",
+  "des/des_grid_W5.json": "8764d3cff9146fee78af2e2db8e3521cde2874b3e4fabc06889f5e666a6bdebf",
+  "live_b1/live_runs.json": "31e75eb30861d5f777a48adce71255808d9dd3546ce90faabff7563719e4d8c4",
+  "des_validation_b1/des_validation.json": "bdc99e45eefa1d423e8dbf9ce94530823a4132d5c66288da2be6c649d1c74558"
+ },
+ "commands": [
+  "python ../analysis/stage4_live.py ... --b 1 (b=1, W=0, rho=0.5, P1 and P3) -> runs/guide/review2/live_b1",
+  "python ../analysis/stage4_des.py validate --measure runs/guide/stage4/measure --live runs/guide/review2/live_b1 --out runs/guide/review2/des_validation_b1",
+  "python ../analysis/stage4_des.py grid --measure runs/guide/stage4/measure --out runs/guide/review2/des --W16 {0,5} --tag W{0,5} --policies P1 P2 P3 ORACLE_P3",
+  "python ../analysis/review2_analyses.py --out runs/guide/review2/analyses_part1.json --parts y2 y3 y4 y6 ci",
+  "python ../analysis/review2_analyses.py --out runs/guide/review2/analyses_part2.json --parts y1"
+ ]
+}

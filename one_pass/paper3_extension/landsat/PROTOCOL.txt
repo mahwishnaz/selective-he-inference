@@ -1,0 +1,37 @@
+Statlog Landsat Satellite prospective transfer experiment
+
+Use the UCI archive https://archive.ics.uci.edu/static/public/146/statlog+landsat+satellite.zip
+SHA-256 7c54e0e11c872a1b0b647da370d596dcb06746159cce4121d92ccd70b7d7ce3c
+Keep official sat.trn (4435) and sat.tst (2000) roles. Rows have 36 features with labels
+1, 2, 3, 4, 5, 7. Fit training-only feature mean and population standard deviation,
+clip standardized values to [-4,4], and round to 1/256. Use the official test file once,
+only after recording SHA-256 of all code, this file and three complete training artifacts.
+This internal record carries no independent timestamp. Retain all arms, even poorer outcomes.
+
+Three 36-16-6 single-ReLU models, seeds 7,8,9. Fixed Adam training using 100 epochs, batches of
+128, learning rate .01/(1+.01*epoch), L2 .0001, Q16 weights. Training-role reference winners
+alone drive all certificate fitting. Reuse the frozen heads and optimizer settings of the
+Dry Bean pilot. No validation-based hyperparameter search. Train-only dry check on 24 examples
+per seed for shape and exact inequalities before the one official evaluation.
+
+Primary comparison: 12-component single and ten-rule models vs trained 30 direct outputs and
+the rank-compressed nonuniform support collection at 128 KiB. Include original direct top-r
+supports at equal scalar count r, QR pivot-only r, the top 30 supports, and all selected
+direct supports (at most 512, with early exhaustion). No result-based arm selection.
+Fixed bank uses one analytic rule, one global and eight within-winner clusters (seed 42).
+Nonuniform candidate groups use train-role winner means, k=2,4,8,16,32,64,128 when feasible
+plus up to 360 deterministic training anchors per class, all seed 42. For each directed gap
+select up to 72 supports by count of newly covered winning training rows. Keep the first
+per gap, merge remaining choices in descending marginal count, cap at 512. QR uses relative
+rank tolerance 1e-12 and at most 30 fractional bits for signed 32-bit reconstruction weights;
+charge the global quantization error on the clipped input domain, component noise and rounding.
+Budget includes 16-byte format header, one index byte per pivot, (4r+9) bytes per additional
+row, excluding model metadata. The ten-rule head uses Q16 decoder weights and Q40 offsets.
+
+Ideal mathematical evaluation only. Every output rounded to nearest Q24 with conservative
+eta=2^-16 plus one Q24 rounding unit per decoded scalar. Every positive decision audited
+against the exact frozen reference. Report accuracy of the frozen reference against the task
+labels separately from coverage, accepted-reference disagreements and raw counts for every
+method and seed. Give paired gains/losses for the primary method vs controls. No CKKS cost
+or noise guarantee. The same 2,000 held-out rows are reused across models; overlapping image
+neighbourhoods from one scene do not constitute independently sampled scenes.

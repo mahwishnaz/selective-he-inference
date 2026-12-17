@@ -1,0 +1,28 @@
+\begin{table*}[!t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Frozen final evaluation (Stage 5) on the official person-separated UCI test splits, three training seeds. Reference accuracy, fast-agreement ceiling, fast gate (root table) with both denominators, final coverage of always-precise (P1) and of selective execution, and accepted disagreements over accepted labels. Percentages of all attempted test inputs unless noted.}
+\label{tab-stage5-coverage}
+\begin{tabular}{@{}lcrrrrrrrrrr@{}}
+\toprule
+ & & & \multicolumn{2}{c}{Accuracy} & & & \multicolumn{2}{c}{Fast gate} & \multicolumn{2}{c}{Final} & \\
+\cmidrule(lr){4-5}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+Model & Seed & $n$ & Ref. & Val & Ties & Ceil. & Passes (\%) & /elig. & P1 & Sel. & Disagr. \\
+\midrule
+OptDigits MLP & 7 & 1{,}797 & 95.4 & 97.9 & 0 & 93.6 & 11 (0.6) & 0.6 & 50.8 & 50.8 & 0/924 \\
+OptDigits MLP & 8 & 1{,}797 & 95.5 & 98.4 & 0 & 97.4 & 4 (0.2) & 0.2 & 53.9 & 53.9 & 0/973 \\
+OptDigits MLP & 9 & 1{,}797 & 95.5 & 98.3 & 0 & 97.7 & 3 (0.2) & 0.2 & 46.2 & 46.2 & 0/833 \\
+\midrule
+PenDigits MLP & 7 & 3{,}498 & 96.5 & 98.6 & 0 & 86.2 & 0 (0.0) & 0.0 & 19.1 & 19.1 & 0/669 \\
+PenDigits MLP & 8 & 3{,}498 & 96.6 & 98.9 & 0 & 91.7 & 0 (0.0) & 0.0 & 13.7 & 13.7 & 0/478 \\
+PenDigits MLP & 9 & 3{,}498 & 96.8 & 98.8 & 0 & 90.8 & 0 (0.0) & 0.0 & 21.3 & 21.3 & 0/745 \\
+\midrule
+OptDigits CNN$^\ast$ & 7 & 1{,}797 & 93.3 & 96.0 & 0 & 97.0 & 0 (0.0) & 0.0 & 48.2 & 48.2 & 0/867 \\
+OptDigits CNN$^\ast$ & 8 & 1{,}797 & 93.7 & 96.4 & 0 & 98.2 & 17 (0.9) & 0.9 & 64.8 & 64.8 & 0/1182 \\
+OptDigits CNN$^\ast$ & 9 & 1{,}797 & 93.1 & 96.0 & 0 & 96.7 & 0 (0.0) & 0.0 & 52.4 & 52.4 & 0/941 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize MLP rows: gates applied to decoded OpenFHE scores of every test input (EMPIRICAL\_HE; acceptance is CONDITIONAL\_AGREEMENT under the configured $\eta$, \texttt{formal\_eta\_validated: false}). $^\ast$CNN: ideal polynomial evaluation only, no HE execution; its columns use ideal polynomial scores (VERIFIED\_APPROXIMATION). Ceiling: fast winner equals the unique reference winner. Fast gate /elig.: fast passes over fast-eligible inputs (inside the artifact domain). Final Sel.: selective execution, fast pass or precise pass. Disagr.: accepted labels differing from the unique reference / accepting gate evaluations, that is, final accepted requests plus fast passes (a request that passes both gates is counted twice; OptDigits seed 7: 913 + 11 = 924). Val: same seed's floating reference on the full validation role. Ties: inputs without a unique reference winner. Models trained, profiles fitted and artifacts compiled on the training partition only, frozen (SHA-256) before the test rows were opened.\end{minipage}
+\end{table*}

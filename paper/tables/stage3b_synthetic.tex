@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Positive control (Stage 3b): the Stage 3 pipeline on the synthetic pilot, Arm A. Validation inputs accepted of 128, realized bytes, nodes and development rows rescued by installed actions (ranges over the Stage 3 byte and call budgets), and the Handbook reproduction cell.}
+\label{tab-stage3b-synthetic}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Stage 3 pilot budgets} & \multicolumn{2}{c}{Handbook cell} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}
+Method & Val. & Bytes & Nodes & Resc. & Val. & Exp. \\
+\midrule
+Global uniform & 57 & 724 & 1 & 0 & 57 & 57 \\
+Global coordinate & 68 & 763 & 1 & 0 & 68 & 68 \\
+Global abs.\ pair & 82 & 778 & 1 & 0 & 82 & 82 \\
+Global dir.\ pair & 88 & 849 & 1 & 0 & 88 & 88 \\
+\midrule
+Uniform tree & 98 & 3983 & 31 & 8 & 102 & 102 \\
+Width-priority tree & 98 & 3983 & 31 & 8 & 102 & 102 \\
+Adaptive dense & 86 & 1873 & 11 & 6 & 86 & 86 \\
+Sparse single-pair & 86 & 1570 & 11 & 6 & 86 & 86 \\
+Sparse bundle (prop.) & 86 & 1570 & 11 & 6 & 86 & 86 \\
+\midrule
+Adaptive dense, no LA & 86 & 1873 & 11 & 6 & 86 & -- \\
+Sparse single, no LA & 86 & 1570 & 11 & 6 & 86 & -- \\
+Sparse bundle, no LA & 86 & 1570 & 11 & 6 & 86 & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Stage 3 pilot budgets: depth 4, at most 4 features (the input has 2), 6 byte $\times$ call cells (bytes 8{,}192, 32{,}768, 131{,}072; calls 33, 129). Handbook cell: the synthetic pilot's own options (16{,}384 bytes, 65 calls, depth 5, 2 features, lookahead on); LA: lookahead. Exp.: Handbook value; reproduced: yes. Fresh node bound / root bound on the largest uniform tree: median 0.85, minimum 0.36, below 1 for 99\,\% of node--pair bounds (OptDigits/PenDigits: never below 1, Table~\ref{tab-stage3-tightening}). Evidence: VERIFIED\_APPROXIMATION bounds; acceptance on the pilot's frozen \emph{bounded} simulated validation scores (not CKKS).\end{minipage}
+\end{table}

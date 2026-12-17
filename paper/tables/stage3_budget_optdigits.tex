@@ -1,0 +1,31 @@
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Budget use by the compiler (Stage 3), OptDigits MLP. Realized public bytes at each byte budget (proof calls 129), proof calls used at each call budget (bytes 131{,}072), installed actions and stop reasons; ranges over both verifier arms and the remaining budget.}
+\label{tab-stage3-budget-optdigits}
+\begin{tabular}{@{}lrrrrrccrrrrrcc@{}}
+\toprule
+ & \multicolumn{7}{c}{Pilot region budget} & \multicolumn{7}{c}{Deep region budget} \\
+\cmidrule(lr){2-8}\cmidrule(lr){9-15}
+ & \multicolumn{3}{c}{Bytes} & \multicolumn{2}{c}{Calls} & & & \multicolumn{3}{c}{Bytes} & \multicolumn{2}{c}{Calls} & & \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){9-11}\cmidrule(lr){12-13}
+Method & 8K & 32K & 128K & $c{=}33$ & $c{=}129$ & Act. & Stop & 8K & 32K & 128K & $c{=}33$ & $c{=}129$ & Act. & Stop \\
+\midrule
+Global uniform & 1491 & 1491 & 1491 & 1 & 1 & 0 & G & 1491 & 1491 & 1491 & 1 & 1 & 0 & G \\
+Global coordinate & 1654 & 1654 & 1654 & 1 & 1 & 0 & G & 1654 & 1654 & 1654 & 1 & 1 & 0 & G \\
+Global abs.\ pair & 2553 & 2553 & 2553 & 1 & 1 & 0 & G & 2553 & 2553 & 2553 & 1 & 1 & 0 & G \\
+Global dir.\ pair & 3486 & 3486 & 3486 & 1 & 1 & 0 & G & 3486 & 3486 & 3486 & 1 & 1 & 0 & G \\
+Uniform tree & 7272 & 21892 & 21892 & 31 & 31 & 3--15 & BDV & 7272 & 31652 & 81730 & 33 & 129 & 3--64 & V \\
+Width-priority tree & 7272 & 21892 & 21892 & 31 & 31 & 3--15 & BDV & 7272 & 31652 & 81730 & 33 & 129 & 3--64 & V \\
+Adaptive dense & 2553 & 2553 & 2553 & 12 & 21 & 0 & V & 2553 & 2553 & 2553 & 33 & 45 & 0 & V \\
+Sparse single-pair & 2553 & 2553 & 2553 & 12 & 21 & 0 & V & 2553 & 2553 & 2553 & 33 & 45 & 0 & V \\
+Sparse bundle (prop.) & 2553 & 2553 & 2553 & 12 & 21 & 0 & V & 2553 & 2553 & 2553 & 33 & 45 & 0 & V \\
+Adaptive dense, no lookahead & 2553 & 2553 & 2553 & 9 & 9 & 0 & N & 2553 & 2553 & 2553 & 33 & 33 & 0 & N \\
+Sparse single, no lookahead & 2553 & 2553 & 2553 & 9 & 9 & 0 & N & 2553 & 2553 & 2553 & 33 & 33 & 0 & N \\
+Sparse bundle, no lookahead & 2553 & 2553 & 2553 & 9 & 9 & 0 & N & 2553 & 2553 & 2553 & 33 & 33 & 0 & N \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Stop reasons: G global method (one proof); D maximum depth reached; V no admissible action within the remaining proof-call budget (lookahead reserve exhausted or child proofs refused); B no admissible action within the byte budget; N no action with positive development gain. Lookahead reserves 1/10 of the call budget. Arms A and B produced byte-identical artifacts in all 288 of 288 paired compiles. Validation acceptance for every row is in Table~\ref{tab-stage3-coverage}. Evidence: VERIFIED\_APPROXIMATION; compile statistics.\end{minipage}
+\end{table*}

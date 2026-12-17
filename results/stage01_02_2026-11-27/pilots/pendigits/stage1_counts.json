@@ -1,0 +1,20 @@
+{
+ "artifact_id": "bbfe09fe492a78c705dc97bc1851d34b7c4aefdba1c9e25f0336fd274d76a19c",
+ "cache_id": "cd5355732b34736cd48137020f8cf22033646878a4261c485083959d30bb693b",
+ "counts": {
+  "agree": 111,
+  "n": 128,
+  "pointwise": 33,
+  "pointwise_but_disagree": 0,
+  "pointwise_signed": 111,
+  "public": 0,
+  "public_but_not_pointwise": 0
+ },
+ "eta": "1/65536",
+ "evidence": "exact reproduction (Fraction arithmetic) on ideal polynomial scores",
+ "method": "sparse_bundle",
+ "model_id": "04a047de900a3795f290ea30bc31043960bd8b11af46192ef67438119172d161",
+ "profile_id": "c4e3d61a6956ac0a117065b76d20223441f452ade5b405496b82be65e01760a5",
+ "run": "runs/guide/pendigits/experiment",
+ "schema": "stage1-counts-v1"
+}

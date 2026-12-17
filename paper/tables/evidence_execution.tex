@@ -1,0 +1,34 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Execution error: decoded OpenFHE scores against the same exact polynomial, per profile and run scope (OptDigits MLP, validation rows). Maximum over executed rows and classes.}
+\label{tab-evidence-execution}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Scope & Batches & Rows & Max error & \% of $\eta$ & Exceed. \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Fast profile}} \\
+S2 cold, fast-only & 10 & 85 & 1.46e-07 & 0.96 & 0 \\
+S2 cold, policy leg & 10 & 85 & 1.62e-07 & 1.06 & 0 \\
+S4 warm-ups & 10 & 85 & 1.56e-07 & 1.02 & 0 \\
+S4 warm campaign & 120 & 720 & 2.29e-07 & 1.50 & 0 \\
+S4 live & 80 & 768 & 2.14e-07 & 1.41 & 0 \\
+S4b live & 9 & 128 & 1.64e-07 & 1.08 & 0 \\
+S4 smoke (unused) & 1 & 16 & 1.31e-07 & 0.86 & 0 \\
+All scopes & 240 & 1{,}887 & 2.29e-07 & 1.50 & 0 \\
+\midrule
+\multicolumn{6}{@{}l}{\textit{Precise profile}} \\
+S2 cold, precise-only & 10 & 85 & 1.75e-08 & 1.84 & 0 \\
+S2 cold, policy leg & 10 & 85 & 1.68e-08 & 1.76 & 0 \\
+S4 warm-ups & 10 & 85 & 2.05e-08 & 2.15 & 0 \\
+S4 warm campaign & 120 & 720 & 2.82e-08 & 2.96 & 0 \\
+S4 live & 82 & 774 & 3.42e-08 & 3.59 & 0 \\
+S4b live & 17 & 254 & 2.90e-08 & 3.04 & 0 \\
+S4 smoke (unused) & 1 & 16 & 1.38e-08 & 1.45 & 0 \\
+All scopes & 250 & 2{,}019 & 3.42e-08 & 3.59 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Configured allowance $\eta$: fast $2^{-16}$ (1.53e-05), precise $2^{-20}$ (9.54e-07). An exceedance is a row whose largest class error exceeds $\eta$. Errors include the binary64 conversion of inputs and coefficients. $\eta$ is an assumption (\texttt{formal\_eta\_validated: false}); these observations support conditional agreement on the executed rows only, not a uniform bound. S2/S4/S4b: Stage 2, 4, 4b. Cold: fresh process and keys per run; warm: one server process. Evidence: EMPIRICAL\_HE.\end{minipage}
+\end{table}

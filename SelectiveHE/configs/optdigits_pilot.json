@@ -1,0 +1,10 @@
+{
+  "dataset": "optdigits", "archive": "data/raw/optdigits.zip", "output": "runs/optdigits_pilot", "split_seed": 42,
+  "training": {"hidden": 16, "epochs": 100, "batch_size": 128, "learning_rate": 0.01, "l2": 0.0001, "seed": 7, "weight_bits": 16},
+  "fast": {"degree": 2, "eta": "1/65536", "coefficient_bits": 24},
+  "precise": {"degree": 6, "eta": "1/1048576", "coefficient_bits": 24},
+  "development_limit": 64, "evaluation_limit": 128, "evaluation_role": "val", "subset_seed": 101,
+  "backend": "ideal", "noise_seed": 11,
+  "compiler": {"max_bytes": 32768, "max_verify_calls": 33, "max_depth": 4, "bound_bits": 20, "subdivisions": 1, "max_features": 4, "thresholds_per_feature": 1, "seed": 0, "lookahead": true},
+  "methods": ["global_uniform", "global_coordinate", "global_pair_abs", "global_pair_interval", "uniform", "width", "dense_greedy", "sparse_single", "sparse_bundle"]
+}

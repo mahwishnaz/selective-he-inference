@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Cost of a retry on real OpenFHE (Stage 2), OptDigits MLP, validation inputs. Seconds of single-thread C++ work per invocation, mean $\pm$ s.d.\ over 5 cold repetitions on one host.}
+\label{tab-stage2-cost}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+ & Fast (deg.\ 2) & Precise (deg.\ 6) \\
+\midrule
+Requested depth/scale/first mod. & 6/40/60 & 10/45/60 \\
+Resolved $N$, $\log_2 Q$ & $2^{15}$, 301 & $2^{15}$, 511 \\
+Max.\ observed error, all runs & 1.62e-07 & 1.75e-08 \\
+\midrule
+ & Batch 1 & Batch 16 \\
+\midrule
+Active / padded slots & 1 / 7 & 16 / 0 \\
+$F$ (fast route + check) & 4.06 $\pm$ 0.01 & 4.10 $\pm$ 0.01 \\
+$P$ (precise route + check) & 9.85 $\pm$ 0.03 & 9.87 $\pm$ 0.03 \\
+$R$ (retry coordination) & 0.003 & 0.045 \\
+Cold setup fast / precise & 0.13 / 0.18 & 0.13 / 0.18 \\
+Precise batches executed (of 5) & 5 & 5 \\
+Selective, warm & 13.92 $\pm$ 0.03 & 14.01 $\pm$ 0.03 \\
+Always-precise, warm & 9.85 $\pm$ 0.03 & 9.87 $\pm$ 0.03 \\
+Break-even acceptance $a^\ast$ & 0.413 & 0.947 \\
+Observed fast acceptance & 0.00 & 0.00 \\
+Ceiling (reference agreement) & 1/1 & 16/16 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Warm work excludes context and key generation (reported as cold setup). $a^\ast=(F+R)/(P+R)$ for one request; for 16 rows sharing one precise batch whose cost does not shrink with the retried rows, saving requires all rows to pass, $a^{16}>F/P$. Evidence: measured cost (local single-process harness, no network); scores EMPIRICAL\_HE, the allowance $\eta$ is assumed, not proved. Security HEStd\_128\_classic, OpenFHE 1.5.1.\end{minipage}
+\end{table}

@@ -1,0 +1,295 @@
+{
+ "artifact_id": "3e963e41b43c7902c509767521bc329436f780628b5fdd5bc02c7fe10b9121b4",
+ "evidence": "VERIFIED_APPROXIMATION bounds; ideal scores; true d is an offline diagnostic the client never sees",
+ "lost_by_s4_ids": [],
+ "missed_closest": {
+  "accepted": false,
+  "closest_blocking": 7,
+  "competitors": [
+   {
+    "competitor": 7,
+    "decoded_gap": 15.144099699583478,
+    "published_L": -15.179014205932617,
+    "published_U": 15.179014205932617,
+    "slack": -0.03494502392726355,
+    "slack_exact": "-10561485423179979245383/302231454903657293676544",
+    "true_d_diagnostic": 2.9631161194819806
+   },
+   {
+    "competitor": 3,
+    "decoded_gap": 19.72291553805251,
+    "published_L": -17.01282787322998,
+    "published_U": 17.01282787322998,
+    "slack": 2.7100571472444077,
+    "slack_exact": "3276258057934929333934059/1208925819614629174706176",
+    "true_d_diagnostic": 1.0361825308457977
+   },
+   {
+    "competitor": 5,
+    "decoded_gap": 22.184823327324686,
+    "published_L": -18.457210540771484,
+    "published_U": 18.457210540771484,
+    "slack": 3.727582268975076,
+    "slack_exact": "4506370449701652951223151/1208925819614629174706176",
+    "true_d_diagnostic": 4.7239204363379566
+   },
+   {
+    "competitor": 6,
+    "decoded_gap": 21.26091549430526,
+    "published_L": -15.50329875946045,
+    "published_U": 15.50329875946045,
+    "slack": 5.757586217266684,
+    "slack_exact": "3480247318355508876939453/604462909807314587353088",
+    "true_d_diagnostic": 4.838389242970558
+   },
+   {
+    "competitor": 8,
+    "decoded_gap": 17.378263010354935,
+    "published_L": -11.443927764892578,
+    "published_U": 11.443927764892578,
+    "slack": 5.934304727884233,
+    "slack_exact": "896766775875051968798307/151115727451828646838272",
+    "true_d_diagnostic": 3.857625904577793
+   },
+   {
+    "competitor": 1,
+    "decoded_gap": 20.224045344955815,
+    "published_L": -13.690567016601562,
+    "published_U": 13.690567016601562,
+    "slack": 6.533447810776127,
+    "slack_exact": "7898453749551934119093931/1208925819614629174706176",
+    "true_d_diagnostic": 5.000985264072367
+   },
+   {
+    "competitor": 4,
+    "decoded_gap": 29.192298544738314,
+    "published_L": -19.19118022918701,
+    "published_U": 19.19118022918701,
+    "slack": 10.001087797973177,
+    "slack_exact": "12090573263202589324087483/1208925819614629174706176",
+    "true_d_diagnostic": 10.327700040761393
+   },
+   {
+    "competitor": 0,
+    "decoded_gap": 27.26395129895106,
+    "published_L": -16.62717342376709,
+    "published_U": 16.62717342376709,
+    "slack": 10.636747357605845,
+    "slack_exact": "6429519258663693985755223/604462909807314587353088",
+    "true_d_diagnostic": 6.049695512429689
+   },
+   {
+    "competitor": 9,
+    "decoded_gap": 31.65926663368947,
+    "published_L": -17.225019454956055,
+    "published_U": 17.225019454956055,
+    "slack": 14.43421666115529,
+    "slack_exact": "17449897207582295747546187/1208925819614629174706176",
+    "true_d_diagnostic": 6.2039203427900125
+   }
+  ],
+  "eta": "1/65536",
+  "id_within_val_role": 316,
+  "min_slack": -0.03494502392726355,
+  "n_blocking": 1,
+  "reference_winner": 2,
+  "winner": 2
+ },
+ "missed_count_agree_pointwise_not_public": 65,
+ "recovered": [
+  {
+   "after_s4": {
+    "accepted": true,
+    "closest_blocking": 7,
+    "competitors": [
+     {
+      "competitor": 7,
+      "decoded_gap": 15.144099699583478,
+      "published_L": -15.010478047289084,
+      "published_U": 13.684628444161847,
+      "slack": 0.13359113471626924,
+      "slack_exact": "40375443007528535015629/302231454903657293676544",
+      "true_d_diagnostic": 2.9631161194819806
+     },
+     {
+      "competitor": 3,
+      "decoded_gap": 19.72291553805251,
+      "published_L": -16.831272441588442,
+      "published_U": 13.521142404022584,
+      "slack": 2.891612578885945,
+      "slack_exact": "3495745106937662345082155/1208925819614629174706176",
+      "true_d_diagnostic": 1.0361825308457977
+     },
+     {
+      "competitor": 5,
+      "decoded_gap": 22.184823327324686,
+      "published_L": -18.20353356627951,
+      "published_U": 16.397413282018057,
+      "slack": 3.9812592434670515,
+      "slack_exact": "4813047094006723777254063/1208925819614629174706176",
+      "true_d_diagnostic": 4.7239204363379566
+     },
+     {
+      "competitor": 6,
+      "decoded_gap": 21.26091549430526,
+      "published_L": -15.253842081635028,
+      "published_U": 14.242326858663336,
+      "slack": 6.007042895092105,
+      "slack_exact": "3631034627704728589215273/604462909807314587353088",
+      "true_d_diagnostic": 4.838389242970558
+     },
+     {
+      "competitor": 8,
+      "decoded_gap": 17.378263010354935,
+      "published_L": -11.307383325745613,
+      "published_U": 9.916630313019425,
+      "slack": 6.070849167031198,
+      "slack_exact": "917400788126247477735125/151115727451828646838272",
+      "true_d_diagnostic": 3.857625904577793
+     },
+     {
+      "competitor": 1,
+      "decoded_gap": 20.224045344955815,
+      "published_L": -13.532100663070352,
+      "published_U": 12.566491368766597,
+      "slack": 6.691914164307337,
+      "slack_exact": "8090027815875993878349571/1208925819614629174706176",
+      "true_d_diagnostic": 5.000985264072367
+     },
+     {
+      "competitor": 4,
+      "decoded_gap": 29.192298544738314,
+      "published_L": -18.928897992657717,
+      "published_U": 18.25368606868379,
+      "slack": 10.26337003450247,
+      "slack_exact": "12407653030969123736733067/1208925819614629174706176",
+      "true_d_diagnostic": 10.327700040761393
+     },
+     {
+      "competitor": 0,
+      "decoded_gap": 27.26395129895106,
+      "published_L": -16.42989367782964,
+      "published_U": 14.49764350023871,
+      "slack": 10.834027103543296,
+      "slack_exact": "6548767547939093236929555/604462909807314587353088",
+      "true_d_diagnostic": 6.049695512429689
+     },
+     {
+      "competitor": 9,
+      "decoded_gap": 31.65926663368947,
+      "published_L": -17.072884289812944,
+      "published_U": 13.55015849386127,
+      "slack": 14.5863518262984,
+      "slack_exact": "17633817336795138112695387/1208925819614629174706176",
+      "true_d_diagnostic": 6.2039203427900125
+     }
+    ],
+    "eta": "1/65536",
+    "id_within_val_role": 316,
+    "min_slack": 0.13359113471626924,
+    "n_blocking": 0,
+    "reference_winner": 2,
+    "winner": 2
+   },
+   "before_s1": {
+    "accepted": false,
+    "closest_blocking": 7,
+    "competitors": [
+     {
+      "competitor": 7,
+      "decoded_gap": 15.144099699583478,
+      "published_L": -15.179013803930516,
+      "published_U": 13.97092016143074,
+      "slack": -0.03494462192516252,
+      "slack_exact": "-10561363925500110510471/302231454903657293676544",
+      "true_d_diagnostic": 2.9631161194819806
+     },
+     {
+      "competitor": 3,
+      "decoded_gap": 19.72291553805251,
+      "published_L": -17.01282737234251,
+      "published_U": 13.915233607106666,
+      "slack": 2.7100576481318788,
+      "slack_exact": "3276258663470725735674347/1208925819614629174706176",
+      "true_d_diagnostic": 1.0361825308457977
+     },
+     {
+      "competitor": 5,
+      "decoded_gap": 22.184823327324686,
+      "published_L": -18.45721040861653,
+      "published_U": 16.712550824354373,
+      "slack": 3.727582401130033,
+      "slack_exact": "4506370609467192739200879/1208925819614629174706176",
+      "true_d_diagnostic": 4.7239204363379566
+     },
+     {
+      "competitor": 6,
+      "decoded_gap": 21.26091549430526,
+      "published_L": -15.503297995788747,
+      "published_U": 14.513532398215434,
+      "slack": 5.757586980938386,
+      "slack_exact": "3480247779966728422555005/604462909807314587353088",
+      "true_d_diagnostic": 4.838389242970558
+     },
+     {
+      "competitor": 8,
+      "decoded_gap": 17.378263010354935,
+      "published_L": -11.443927429441393,
+      "published_U": 10.144594893654023,
+      "slack": 5.934305063335418,
+      "slack_exact": "896766826567001700586691/151115727451828646838272",
+      "true_d_diagnostic": 3.857625904577793
+     },
+     {
+      "competitor": 1,
+      "decoded_gap": 20.224045344955815,
+      "published_L": -13.690566822858385,
+      "published_U": 12.794351107775245,
+      "slack": 6.533448004519306,
+      "slack_exact": "7898453983773064674811947/1208925819614629174706176",
+      "true_d_diagnostic": 5.000985264072367
+     },
+     {
+      "competitor": 4,
+      "decoded_gap": 29.192298544738314,
+      "published_L": -19.191179799941125,
+      "published_U": 18.607543791458458,
+      "slack": 10.001088227219064,
+      "slack_exact": "12090573782129025529329595/1208925819614629174706176",
+      "true_d_diagnostic": 10.327700040761393
+     },
+     {
+      "competitor": 0,
+      "decoded_gap": 27.26395129895106,
+      "published_L": -16.627173214076606,
+      "published_U": 14.864385367381429,
+      "slack": 10.636747567296329,
+      "slack_exact": "6429519385413813862125079/604462909807314587353088",
+      "true_d_diagnostic": 6.049695512429689
+     },
+     {
+      "competitor": 9,
+      "decoded_gap": 31.65926663368947,
+      "published_L": -17.225019310879194,
+      "published_U": 13.947284212414802,
+      "slack": 14.434216805232152,
+      "slack_exact": "17449897381760533139653963/1208925819614629174706176",
+      "true_d_diagnostic": 6.2039203427900125
+     }
+    ],
+    "eta": "1/65536",
+    "id_within_val_role": 316,
+    "min_slack": -0.03494462192516252,
+    "n_blocking": 1,
+    "reference_winner": 2,
+    "winner": 2
+   },
+   "proof_seconds_s1": 0.005702754016965628,
+   "proof_seconds_s4": 0.016553206369280815
+  }
+ ],
+ "recovered_by_s4_ids": [
+  316
+ ],
+ "run": "runs/guide/optdigits"
+}

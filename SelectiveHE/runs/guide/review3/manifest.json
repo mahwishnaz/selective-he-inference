@@ -1,0 +1,34 @@
+{
+ "round": 3,
+ "date": "2026-12-02",
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_kb": 131082008,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "preregistration": "notes/review_round_3_preregistration.md",
+ "preregistration_sha256": "3ef06efd98cbed42565cd2e5aebd9f7a2fb605252adc27f061b1e8b653d89b53",
+ "data_roles": "train/dev/val only, or frozen aggregates; test splits not opened",
+ "scripts": {
+  "analysis/review3_analyses.py": "5227f2fda0e67cfabe29e5a43c0231ec450144c689cd93d0651ae4c2dee84ef0",
+  "analysis/stage4_des.py": "78462ef90432170328567062d10cd247a44e15edcaada60e63e6688d2e3de37e",
+  "analysis/stage4_live.py": "4d5dcaa67ca218583fa73682fc07f93ac437d77c67aabb34c7a51e8fb20bbad3",
+  "analysis/review1_passrate.py": "afb264087822c7c958f6f4456c37e8be2d4c7b222cdfbd1c7c77bc2a11dd372f"
+ },
+ "outputs": {
+  "analyses_a.json": "6cd865b7f7447fbcd75918e07a9895bf51b3d9a3fbaaca81ccca42937591ff0b",
+  "analyses_des.json": "75df26a62af887bd614a566a4993d7e0806c858fe626d204a0ae1f25a22131af",
+  "live_W30_rho0.3/live_runs.json": "f16fbf86cc6238f2d11173b488052b15fc1f85ba2987dcd5bce3d24cbe138c1d",
+  "live_W30_rho0.7/live_runs.json": "55c5cf14cde66348b5dec06bdaf0cb19a946ae712f34333a6fa279d6057dbedf",
+  "live_W30_rho1.1/live_runs.json": "494512d6d4b02787c40e029b0ebf0c169e495ec6f0ee2e26808c7550a9afaa25",
+  "des_validation_W30_rho0.3/des_validation.json": "44dca9a08843de4d728258ecb54eeebd69b750703680482b054a81d34eb90ed0",
+  "des_validation_W30_rho0.7/des_validation.json": "619c315351aec81eaf5150b6727dd89b882db93949ed9c977e280e7c4606a17f",
+  "des_validation_W30_rho1.1/des_validation.json": "00b72ce938b934effef016db39d8730ab7b05a9f5e5b9060d2459088e17d28af"
+ },
+ "commands": [
+  "python ../analysis/review3_analyses.py --out runs/guide/review3/analyses_a.json --parts z1 z2 z4",
+  "python ../analysis/review3_analyses.py --out runs/guide/review3/analyses_des.json --parts z5 z6 z7",
+  "python ../analysis/stage4_live.py --measure runs/guide/stage4/measure --out runs/guide/review3/live_W30_rho{0.3,0.7,1.1} --W 30 --rho {r} --policies P1 P3 --reps 1 --n-perm 8 (run alone on the host, 16:00-17:57)",
+  "python ../analysis/stage4_des.py validate --measure runs/guide/stage4/measure --live runs/guide/review3/live_W30_rho{r} --out runs/guide/review3/des_validation_W30_rho{r}"
+ ]
+}

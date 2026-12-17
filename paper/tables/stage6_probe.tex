@@ -1,0 +1,26 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Exploratory probe of client-routable region families (Stage 6) on validation rows; the test splits were not used. Largest number of the 128 validation inputs per MLP that pass the fast gate over all configurations of a row, with the bytes of the public artifact. Evidence: VERIFIED\_APPROXIMATION (proved bounds), ideal polynomial scores, exploratory.}
+\label{tab-stage6-probe}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Design & Regions & kB (OptD./PenD.) & OptD. & PenD. \\
+\midrule
+Root table (abs.\ pair) & 1 & 2.6 / 2.1 & 2 & 0 \\
+Global dir.\ pair & 1 & 3.5 / 3.0 & 2 & 0 \\
+\midrule
+(a) PCA tree, $d=1$--$8$ & 2--256 & 6.7--561 & 2 & 0 \\
+(b) Anchors, $k\le 256$ & 16--256 & 35.3--620 & 2 & 1 \\
+(b) Anchors, over budget & 1{,}024--5{,}242 & 2{,}118--11{,}235 & 2 & 7 \\
+\midrule
+Linear, dev-selected & -- & -- & 2 & 0 \\
+Linear, largest in budget\textsuperscript{a} & -- & -- & 2 & 5 \\
+\midrule
+Fast agrees with ref. & -- & -- & 121 & 111 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize 33 configurations per MLP; budget 1\,MiB. Routing uses the plaintext input only. (a): public principal directions of the training inputs, median splits, depth $d$. (b): training rows as anchors (nearest to $k$-means centres), $\ell_\infty$ box of radius $r=1/32$--$1/2$, root bound outside every box; over budget: $k=1{,}024$ or every training row (diagnostic). At most 79 (OptD.) and 119 (PenD.) of 128 validation inputs fall in a box. \textsuperscript{a}Chosen after the interval results (post hoc): best is PenD.\ $k=256$, $r=1/4$. Accepted disagreements: 0; bound violations in 321{,}882 row--region checks on training, development and validation rows: 0.\end{minipage}
+\end{table}

@@ -1,0 +1,6 @@
+method,n_attempted,n_accepted,coverage_all,accepted_wrong_reference,accepted_reference_disagreement_rate,accepted_ground_truth_accuracy,execution_eta_exceedances,public_bytes,tree_nodes
+global_coordinate,32,0,0.0,0,,,0,1651,1
+global_pair_abs,32,0,0.0,0,,,0,2554,1
+global_pair_interval,32,0,0.0,0,,,0,3502,1
+width,32,0,0.0,0,,,0,7271,7
+sparse_bundle,32,0,0.0,0,,,0,2554,1

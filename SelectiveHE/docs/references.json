@@ -1,0 +1,144 @@
+[
+  {
+    "id": "R1",
+    "title": "Homomorphic Encryption for Arithmetic of Approximate Numbers",
+    "authors": "Jung Hee Cheon, Andrey Kim, Miran Kim, and Yongsoo Song",
+    "venue": "ASIACRYPT 2017",
+    "year": 2017,
+    "url": "https://eprint.iacr.org/2016/421",
+    "note": "Earlier version: Cryptology ePrint Archive, Paper 2016/421."
+  },
+  {
+    "id": "R5",
+    "title": "An Abstract Domain for Certifying Neural Networks",
+    "authors": "Gagandeep Singh, Timon Gehr, Markus Püschel, and Martin Vechev",
+    "venue": "Proceedings of the ACM on Programming Languages 3, POPL, Article 41",
+    "year": 2019,
+    "url": "https://files.sri.inf.ethz.ch/website/papers/DeepPoly.pdf",
+    "note": "DOI: 10.1145/3290354."
+  },
+  {
+    "id": "R6",
+    "title": "Certified Private Inference on Neural Networks via Lipschitz-Guided Abstraction Refinement",
+    "authors": "Edoardo Manino, Bernardo Magri, Mustafa Mustafa, and Lucas Cordeiro",
+    "venue": "Proceedings of the 6th Workshop on Formal Methods for ML-Enabled Autonomous Systems, Kalpa Publications in Computing 16, pp. 35-46",
+    "year": 2023,
+    "url": "https://easychair.org/publications/paper/bVbP",
+    "note": "DOI: 10.29007/59w3."
+  },
+  {
+    "id": "R7",
+    "title": "Certified Error Analysis of Homomorphically Encrypted Neural Networks",
+    "authors": "Philipp Kern, Edoardo Manino, and Carsten Sinz",
+    "venue": "AI Verification, SAIV 2025, Lecture Notes in Computer Science 15947, pp. 156-179, Springer",
+    "year": 2026,
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-99991-8_8",
+    "note": "The publisher's recommended citation uses 2026; the conference was SAIV 2025 and the chapter was first online on 28 October 2025. DOI: 10.1007/978-3-031-99991-8_8. An author-linked version is available at https://openreview.net/forum?id=A6VgbtBrkG."
+  },
+  {
+    "id": "R8",
+    "title": "Encrypted Neural Networks without Overflows",
+    "authors": "Philipp Kern, Lorenzo Rovida, Samuel Teuber, Edoardo Manino, Carsten Sinz, and Alberto Leporati",
+    "venue": "arXiv:2605.23096v2, preprint",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.23096v2",
+    "note": "Version 2 dated 25 August 2026."
+  },
+  {
+    "id": "R11",
+    "title": "ELASM: Error-Latency-Aware Scale Management for Fully Homomorphic Encryption",
+    "authors": "Yongwoo Lee, Seonyoung Cheon, Dongkwan Kim, Dongyoon Lee, and Hanjun Kim",
+    "venue": "32nd USENIX Security Symposium, pp. 4697-4714",
+    "year": 2023,
+    "url": "https://www.usenix.org/conference/usenixsecurity23/presentation/lee-yongwoo"
+  },
+  {
+    "id": "R12",
+    "title": "AutoFHE: Automated Adaption of CNNs for Efficient Evaluation over FHE",
+    "authors": "Wei Ao and Vishnu Naresh Boddeti",
+    "venue": "33rd USENIX Security Symposium, pp. 2173-2190",
+    "year": 2024,
+    "url": "https://www.usenix.org/conference/usenixsecurity24/presentation/ao"
+  },
+  {
+    "id": "R13",
+    "title": "Accurate and Composable Noise Estimates for CKKS with Application to Exact HE Computation",
+    "authors": "Jean-Philippe Bossuat, Anamaria Costache, Christian Mouchet, Lea Nürnberger, and Juan Ramón Troncoso-Pastoriza",
+    "venue": "IACR Communications in Cryptology 2, issue 2",
+    "year": 2025,
+    "url": "https://eprint.iacr.org/2024/853",
+    "note": "Earlier version: Cryptology ePrint Archive, Paper 2024/853; revised 11 August 2025."
+  },
+  {
+    "id": "R14",
+    "title": "Decision-Aware Quadratic ReLU Replacement for HE-Friendly Inference",
+    "authors": "Rui Li, Wenyuan Wu, and Weijie Miao",
+    "venue": "arXiv:2605.22237v2, preprint",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2605.22237v2",
+    "note": "Version 2 dated 22 May 2026."
+  },
+  {
+    "id": "R16",
+    "title": "OpenFHE: Open-Source Fully Homomorphic Encryption Library",
+    "authors": "Ahmad Al Badawi, Andreea Alexandru, Jack Bates, Flavio Bergamaschi, David Bruce Cousins, Saroja Erabelli, Nicholas Genise, Shai Halevi, Hamish Hunt, Andrey Kim, Yongwoo Lee, Zeyu Liu, Daniele Micciancio, Carlo Pascoe, Yuriy Polyakov, Ian Quah, Saraswathy R.V., Kurt Rohloff, Jonathan Saylor, Dmitriy Suponitsky, Matthew Triplett, Vinod Vaikuntanathan, and Vincent Zucca",
+    "venue": "10th Workshop on Encrypted Computing and Applied Homomorphic Cryptography, WAHC 2022",
+    "year": 2022,
+    "url": "https://eprint.iacr.org/2022/915",
+    "note": "Revised ePrint version dated 12 March 2024 includes later library updates."
+  },
+  {
+    "id": "R21",
+    "title": "Pen-Based Recognition of Handwritten Digits",
+    "authors": "Ethem Alpaydin and Fevzi Alimoglu",
+    "venue": "UCI Machine Learning Repository, dataset",
+    "year": 1996,
+    "url": "https://archive.ics.uci.edu/dataset/81/pen%2Bbased%2Brecognition%2Bof%2Bhandwritten%2Bdigits",
+    "note": "UCI recommended dataset citation; archive and source attribution included in the implementation bundle. CC BY 4.0."
+  },
+  {
+    "id": "R22",
+    "title": "Optical Recognition of Handwritten Digits",
+    "authors": "Ethem Alpaydin and Cenk Kaynak",
+    "venue": "UCI Machine Learning Repository, dataset",
+    "year": 1998,
+    "url": "https://archive.ics.uci.edu/dataset/80/optical%2Brecognition%2Bof%2Bhandwritten%2Bdigits",
+    "note": "Official original training and test archives used. CC BY 4.0."
+  },
+  {
+    "id": "R23",
+    "authors": "Python Software Foundation",
+    "title": "fractions - Rational numbers",
+    "venue": "Official Python documentation",
+    "year": 2026,
+    "url": "https://docs.python.org/3/library/fractions.html",
+    "note": "Accessed 27 October 2026. The starter was validated on Python 3.12.14."
+  },
+  {
+    "id": "R24",
+    "authors": "NumPy Developers",
+    "title": "numpy.polynomial.chebyshev.Chebyshev.fit",
+    "venue": "Official NumPy reference documentation",
+    "year": 2026,
+    "url": "https://numpy.org/doc/stable/reference/generated/numpy.polynomial.chebyshev.Chebyshev.fit.html",
+    "note": "Accessed 27 October 2026. The starter pins NumPy 2.3.5."
+  },
+  {
+    "id": "R25",
+    "authors": "OpenFHE project contributors",
+    "title": "OpenFHE Release v1.5.1",
+    "venue": "Official GitHub release",
+    "year": 2026,
+    "url": "https://github.com/openfheorg/openfhe-development/releases/tag/v1.5.1",
+    "note": "Pinned full commit: 1306d14f8c26bb6150d3e6ad54f28dfe1007689e. This is a reproducibility pin, not a latest-version claim."
+  },
+  {
+    "id": "R26",
+    "authors": "OpenFHE project contributors",
+    "title": "Installing OpenFHE on Linux",
+    "venue": "Official OpenFHE documentation",
+    "year": 2026,
+    "url": "https://openfhe-development.readthedocs.io/en/latest/sphinx_rsts/intro/installation/linux.html",
+    "note": "General build background; follow the bundled pinned script for this release."
+  }
+]

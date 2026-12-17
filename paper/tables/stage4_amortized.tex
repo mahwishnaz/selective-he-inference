@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Cold setup, reported separately and amortized (Stage 4): work per attempted request (s) including setup spread over a horizon of $H$ requests, at $\rho=0.5$.}
+\label{tab-stage4-amortized}
+\begin{tabular}{@{}clrrrrr@{}}
+\toprule
+$b$ & Policy & Setup s & Keys MB & $H=1$ & $H=128$ & $H=10{,}000$ \\
+\midrule
+16 & P1 & 0.19 & 29 & 1.08 & 0.90 & 0.90 \\
+16 & P2 & 0.33 & 49 & 1.43 & 1.10 & 1.10 \\
+16 & P3 & 0.33 & 49 & 1.25 & 0.92 & 0.92 \\
+16 & Oracle P3$^\dagger$ & 0.33 & 49 & 0.95 & 0.63 & 0.62 \\
+\midrule
+1 & P1 & 0.19 & 29 & 9.14 & 8.96 & 8.96 \\
+1 & P2 & 0.33 & 49 & 12.74 & 12.42 & 12.42 \\
+1 & P3 & 0.33 & 49 & 12.74 & 12.42 & 12.42 \\
+1 & Oracle P3$^\dagger$ & 0.33 & 49 & 4.42 & 4.09 & 4.09 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Setup = context + key generation + evaluation-key serialization for each profile the policy uses (P1: precise only). Keys: public + evaluation keys that a client would send once. Warm work from the simulation (Table~\ref{tab-stage4-policies}). $^\dagger$Not client-verifiable. Evidence: COST, COST-SIM.\end{minipage}
+\end{table}

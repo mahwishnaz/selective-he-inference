@@ -1,0 +1,24 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Why the trees add nothing (Stage 3): fresh certified $|d_{ij}|$ bound on each node box of the largest compiled tree divided by the root bound, all class pairs. Values $\ge 1$ mean the smaller box certifies no tighter than the whole domain.}
+\label{tab-stage3-tightening}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{3}{c}{OptDigits} & \multicolumn{3}{c}{PenDigits} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Depth & Split & Median & Min & Split & Median & Min \\
+\midrule
+1 & 1 & 1.003 & 1.000 & 1 & 1.015 & 1.001 \\
+2 & 2 & 1.009 & 1.000 & 2 & 1.029 & 1.010 \\
+3 & 3 & 1.009 & 1.000 & 3 & 1.039 & 1.009 \\
+4 & 4 & 1.013 & 1.001 & 4 & 1.045 & 1.011 \\
+5 & 5 & 1.019 & 1.002 & 5 & 1.048 & 1.013 \\
+6 & 6 & 1.023 & 1.003 & 6 & 1.052 & 1.015 \\
+7 & 7 & 1.030 & 1.019 & 7 & 1.053 & 1.033 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Tree: uniform, deep setting, 129 nodes (both datasets), largest budget. Split: coordinates restricted on the deepest path (of 64 and 16), each halved once. Arm B (linear $\cap$ interval) is strictly tighter on 0 of 11{,}610 node--pair bounds, so its columns are identical. Because the compiler keeps the minimum of parent and child, every leaf inherits the root bound. Evidence: VERIFIED\_APPROXIMATION (proved bounds), diagnostic.\end{minipage}
+\end{table}

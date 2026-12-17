@@ -1,0 +1,17 @@
+{
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_gib": 125.0,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "python": "3.12.14",
+ "code": "SelectiveHE 0.1.0 (manifest-clean, 332 files) + work/analysis/stage4_*.py + analysis/stage4_server/server.cpp",
+ "stage4_server_sha256": "44dab1405e1239aa47378c3fca95f141b643740dd2b0fb9e2887f6257e309e32",
+ "openfhe": "1.5.1 @ 1306d14f8c26bb6150d3e6ad54f28dfe1007689e, Release, OpenMP off",
+ "compiler": "g++ 11.5.0, CMake 3.16.3",
+ "git_commit": "none (work/ is not a git repository)",
+ "config": "configs/he_fast.json, configs/he_precise.json; run runs/guide/optdigits; artifacts sparse_bundle.json (= global_pair_abs.json) and precise_global.json",
+ "split": "val 128 rows (frozen pilot subset); official test untouched",
+ "timing": "single-threaded OpenFHE, one host; no other project job during campaign and live runs; no network",
+ "date": "2026-12-01"
+}

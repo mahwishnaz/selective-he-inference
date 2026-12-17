@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{One change at a time on publishable regions (Stage 1). Accepted inputs on development (64) and validation (128) rows; frozen reference, degree-2 profile and rows; directional client gate unless stated.}
+\label{tab-stage1-interventions}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{OptDigits} & \multicolumn{2}{c}{PenDigits} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Change & Dev & Val & Dev & Val \\
+\midrule
+Baseline: global symmetric (root) & 1 & 2 & 0 & 0 \\
+B4 global directional, same interval & 1 & 2 & 0 & 0 \\
+B4 31-node tree, symmetric & 1 & 2 & 0 & 0 \\
+B4 31-node tree, directional & 1 & 2 & 0 & 0 \\
+B5 Bernstein $s{=}12$ (root, dir.) & 1 & 3 & 0 & 0 \\
+B5 bisection $2^8$, monotone (root) & 1 & 2 & 0 & 0 \\
+B5 linear class-gap bound (root) & 1 & 2 & 0 & 0 \\
+B5 linear bound, 31-node tree & 1 & 2 & 0 & 0 \\
+B6 hand tree, depth 8, interval & 1 & -- & 0 & -- \\
+B6 hand tree, depth 8, linear & 1 & -- & 0 & -- \\
+B6 dense\_greedy, hand candidates & 1 & 2 & 0 & 0 \\
+B6 sparse\_bundle, hand candidates & 1 & 2 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Every published bound was re-established by the model owner's exact verifier (linear-bound artifacts coincide with the interval ones at these region sizes) with zero pointwise violations. Hand tree: development-chosen features and median thresholds, 511 proofs; validation not used (--). Evidence: VERIFIED\_APPROXIMATION bounds, ideal polynomial scores; no HE execution.\end{minipage}
+\end{table}

@@ -1,0 +1,23 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Pre-registered Stage 5 expectations and outcomes (declared before the test splits were opened).}
+\label{tab-stage5-expectations}
+\begin{tabular}{@{}cp{0.52\columnwidth}p{0.38\columnwidth}@{}}
+\toprule
+\# & Expectation & Outcome \\
+\midrule
+1 & Reference accuracy within 4\,pp of validation & 9/9 cells hold \\
+2 & Fast coverage $\le$ 5/2/5\,\%; ceiling $\ge$ 85/80/85\,\% (OptD./PenD./CNN$^\ast$) & 9/9 cells hold \\
+3 & No tree method above root by $>1$\,\% of rows; sparse = dense & 6/6 cells hold \\
+4 & P1 final coverage OptD.\ 40--65\,\%, PenD.\ 10--35\,\% & 6/6 cells hold \\
+5 & Accepted disagreement 0 & total 0 \\
+6 & 0 $\eta$ exceedances; max error $\le$ 5\,\% of $\eta$ & fast 1.6\,\%, precise 10.0\,\% of $\eta$; 0 exceedances (miss) \\
+7 & P2, P3 $\ge 1.25\times$ P1 work ($\rho\ge0.9$); P3/P1 $\ge1$ all $\rho$; oracle $<$ P1 (OptD.) & 6/6 cells hold \\
+8 & Simulation passes live validation (seed 7) & OptDigits: miss (oracle thru.), PenDigits: pass \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Cells: dataset $\times$ seed. Headline ``client-verifiable selection saves work'' (P3 below P1 in work in $\ge2$ of 3 seeds): optdigits: not supported, pendigits: not supported. $^\ast$CNN: ideal polynomial evaluation only, no HE execution. Evidence tiers as in Tables~\ref{tab-stage5-coverage}--\ref{tab-stage5-cost}.\end{minipage}
+\end{table}

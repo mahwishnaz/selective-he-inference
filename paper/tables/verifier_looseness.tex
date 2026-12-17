@@ -1,0 +1,22 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Certified width of the winner class-gap discrepancy versus its sampled range on the same box (median over development rows and competitors). Box: $\ell_\infty$ ball of radius $r$ around a development row, clipped to $[0,1]^d$; $r=1$ is the whole domain.}
+\label{tab-verifier-looseness}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{OptDigits} & \multicolumn{3}{c}{PenDigits} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$r$ & Interval & Linear & Sampled & Interval & Linear & Sampled \\
+\midrule
+$1$ & 31.72 & 31.72 & 13.14 & 35.65 & 35.65 & 12.13 \\
+$1/16$ & 11.28 & 6.61 & 1.31 & 8.96 & 4.46 & 1.49 \\
+$1/4$ & 29.08 & 25.80 & 4.76 & 24.65 & 20.23 & 5.03 \\
+$1/64$ & 3.16 & 1.37 & 0.33 & 2.52 & 0.95 & 0.38 \\
+$1/8$ & 19.62 & 13.94 & 2.57 & 15.89 & 9.90 & 2.76 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Sampled: max$-$min of the exact $d$ over the row and 100 random exact points (12 rows); an inner estimate used only as a diagnostic, never as a bound. Interval/linear: VERIFIED\_APPROXIMATION enclosures (score units).\end{minipage}
+\end{table}

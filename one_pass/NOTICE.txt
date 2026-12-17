@@ -1,0 +1,47 @@
+Licences and attribution
+
+The code and implementation documentation in this directory use the MIT licence.
+LICENSE and LICENSE-STARTER preserve the copyright notices from the earlier
+release and the starter implementation. Copyright notices and research authorship
+serve different purposes. Keep both licence texts when distributing derived code.
+
+The original aggregate tables, experiment plans and reproducibility manifests are
+licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+
+Suggested credit for the added work
+Mahwish Naz and Hyunyoung Oh, One-Pass Homomorphic Inference with Compressed
+Class-Margin Certificates, research software and aggregate results, 2026.
+Identify the version or commit used, provide the source link and licence link,
+and describe any changes. The earlier retry study has separate release metadata.
+
+The aggregate tables report derived counts and measurements. No original dataset
+archive is redistributed. Obtain inputs from their original sources. Retain the
+existing SelectiveHE third-party notices when adding this folder to that project.
+
+UCI Machine Learning Repository sources
+
+Optical Recognition of Handwritten Digits, E. Alpaydin and C. Kaynak, 1998.
+https://doi.org/10.24432/C50P49
+Pen-Based Recognition of Handwritten Digits, E. Alpaydin and F. Alimoglu, 1996.
+https://doi.org/10.24432/C5MG6K
+Dry Bean, M. Koklu and I. A. Ozkan, 2020.
+https://doi.org/10.24432/C50S4B
+Human Activity Recognition Using Smartphones, J. Reyes-Ortiz, D. Anguita,
+A. Ghio, L. Oneto and X. Parra, 2013.
+https://doi.org/10.24432/C54S4K
+Statlog (Landsat Satellite), A. Srinivasan, 1993.
+https://doi.org/10.24432/C55887
+Image Segmentation, 1990. The dataset documentation credits the Vision Group
+at the University of Massachusetts.
+https://doi.org/10.24432/C5GP4N
+
+The digit adapters read training members only. Study-specific preprocessing
+includes scaling, quantization, projection or clipping where specified in each
+protocol. The HAR reporting copy omits individual subject columns. Per-model
+and per-depth counts are retained. The original data providers do not endorse
+this study.
+
+External dependencies including OpenFHE, NumPy, SciPy, pandas, Matplotlib
+and Clarabel retain their own licences. No library binary or vendored library
+source is included. The plotting scripts use locally installed fonts.

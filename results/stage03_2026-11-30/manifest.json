@@ -1,0 +1,14 @@
+{
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_gib": 125.0,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "python": "3.12.14",
+ "code": "SelectiveHE 0.1.0 (manifest-clean, 332 files) + work/analysis/stage3_*.py",
+ "git_commit": "none (work/ is not a git repository)",
+ "config": "runs/guide/stage3/grid.json; pilot runs runs/guide/{optdigits,pendigits}",
+ "split": "dev 64 rows (construction), val 128 rows (reporting); official test untouched",
+ "workers": 20,
+ "date": "2026-11-30"
+}

@@ -1,0 +1,21 @@
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Approximation certificate validation: exact reference against the exact polynomial. For every development and validation row, each signed class-gap residual $d_{ij}=(f_i-f_j)-(p_i-p_j)$ must lie in the published interval of its leaf.}
+\label{tab-evidence-approximation}
+\begin{tabular}{@{}llrrrrrrrcc@{}}
+\toprule
+Model & Profile & Rows (dev+val) & Pair checks & Viol. & Max $|d|$ & Max bound & Max $|d|$/bound & Min slack & Outward & Recheck \\
+\midrule
+OptDigits MLP & Fast & 64+128 & 8{,}640 & 0 & 15.92 & 20.89 & 0.80 & 3.17 & yes & reestablished \\
+OptDigits MLP & Precise & 64+128 & 8{,}640 & 0 & 6.21 & 11.43 & 0.63 & 2.05 & yes & reestablished \\
+PenDigits MLP & Fast & 64+128 & 8{,}640 & 0 & 19.38 & 29.35 & 0.71 & 4.00 & yes & reestablished \\
+PenDigits MLP & Precise & 64+128 & 8{,}640 & 0 & 7.14 & 15.21 & 0.61 & 2.72 & yes & reestablished \\
+OptDigits CNN & Fast & 0+32 & -- & 0 & -- & -- & -- & -- & -- & -- \\
+OptDigits CNN & Precise & 0+32 & -- & 0 & -- & -- & -- & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Fast artifact: root table (absolute pair bounds); precise artifact: precise global table. Exact rational arithmetic; residuals of the frozen pilot rows (official test untouched). Outward: every published bound is at least the freshly certified bound (dyadic outward rounding). Recheck: starter owner recheck re-establishes the public artifact from a fresh certificate. CNN: starter audit counter on its 32 validation rows only; CNN: ideal polynomial evaluation only, no HE execution (its expanded circuit is not an HE benchmark). Evidence: VERIFIED\_APPROXIMATION (a proof over the whole supported domain; the rows are a consistency check, not the proof).\end{minipage}
+\end{table*}

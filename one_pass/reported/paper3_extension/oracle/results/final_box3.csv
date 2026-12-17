@@ -1,0 +1,4 @@
+width,n,bank,failed,rescue,blocked,unknown,bank_pct,oracle_lower_pct,oracle_upper_pct,blocked_fraction_of_misses_pct
+16,6123,5207,916,289,627,0,85.04,89.7599,89.7599,68.4498
+32,6123,4559,1564,151,1413,0,74.457,76.9231,76.9231,90.3453
+64,6123,3854,2269,112,2157,0,62.943,64.7722,64.7722,95.0639

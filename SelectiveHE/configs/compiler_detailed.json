@@ -1,0 +1,7 @@
+{
+  "method":"sparse_bundle", "max_bytes":65536, "max_verify_calls":257,
+  "max_depth":6, "bound_bits":20, "subdivisions":2,
+  "max_features":8, "thresholds_per_feature":3, "threshold_bits":24,
+  "lookahead":true, "lookahead_fraction":"1/10", "seed":0,
+  "retry_work":"1/1", "node_lookup_work":"0/1", "entry_lookup_work":"0/1"
+}

@@ -1,0 +1,21 @@
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Real wall-clock policy runs on the warm OpenFHE server versus the trace-driven simulation on the same arrival trace (Stage 4 validation), $b=16$, $\rho=0.5$, 128 validation requests. Live values are means of two repetitions; latencies in seconds; errors in \%.}
+\label{tab-stage4-live}
+\begin{tabular}{@{}lcrrrrrrrrc@{}}
+\toprule
+ & & \multicolumn{3}{c}{Mean latency} & \multicolumn{3}{c}{p95 latency} & \multicolumn{2}{c}{Throughput} & \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-10}
+Policy & Fast/Prec./Inc. & Live & Sim. & Err. & Live & Sim. & Err. & Live & Err. & Pass \\
+\midrule
+Oracle, pooled$^\dagger$ & 121/0/7 & 10.1 & 10.2 & +0.4 & 15.8 & 15.8 & -0.0 & 0.719 & -0.1 & yes \\
+P1 always precise & 0/67/61 & 14.6 & 14.6 & -0.1 & 19.0 & 19.0 & -0.0 & 0.789 & -0.0 & yes \\
+P2 selective, batch-local & 2/65/61 & 18.8 & 19.0 & +1.4 & 24.0 & 24.5 & +2.1 & 0.743 & -1.0 & yes \\
+P3 selective, pooled & 2/65/61 & 24.3 & 24.3 & -0.1 & 33.8 & 33.8 & -0.1 & 0.724 & -1.2 & yes \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Declared criterion: mean and p95 latency within $\pm$10\,\%, throughput within $\pm$5\,\% (simulation: 200 service-draw replicates). Arrival rate 0.892 requests/s; wait limit 10\,s. Measured retry coordination $R$ (scheduler bookkeeping per retry batch, batch-local and pooled): at most 2\,$\mu$s. One host, single-threaded OpenFHE; no network, so no network-latency claim. $^\dagger$Not client-verifiable. Evidence: COST (live), COST-SIM (simulation).\end{minipage}
+\end{table*}

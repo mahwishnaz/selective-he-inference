@@ -1,0 +1,44 @@
+{
+ "stage": 6,
+ "date": "2026-12-02",
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_kB": "131082008",
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "python": "3.12.14",
+ "code_version": "SelectiveHE 0.1.0 (no git repo; script hashes below)",
+ "scripts": {
+  "analysis/stage6_probe.py": "3eada62c557ad2febb6ce1f21086614d9a11b6174507dcc31cb90e87ede1f218",
+  "analysis/stage6_extension.py": "1e2d79d708af7fa709bfb23a3c420fb555e189a0f9aed6820aa90e851b93061b",
+  "analysis/stage6_diag.py": "d4e4c3028b77512ec8cbe663dc8090fcb636ef4ac056e60323cd95d4815fd681",
+  "analysis/stage1_lib.py": "803459677fb01fe3ee0bd16e9f1965124eaa96e1c158832dcd2b3f4d0e974325"
+ },
+ "preregistration_sha256": "c5369e249a8d7b6257000257dbaebed1beaf20fed9c67533513f67ff7573a1ff",
+ "data_roles": "train, dev (64-row subset), val (128-row frozen subset and all val rows); test role refused by code",
+ "commands": [
+  "python ../analysis/stage6_probe.py --out runs/guide/stage6 --workers 20",
+  "python ../analysis/stage6_extension.py --summary runs/guide/stage6/stage6_summary.json --out runs/guide/stage6/extension_linear.json",
+  "python ../analysis/stage6_extension.py --posthoc --summary runs/guide/stage6/stage6_summary.json --out runs/guide/stage6/extension_linear_posthoc.json",
+  "python ../analysis/stage6_diag.py --out runs/guide/stage6/diag.json"
+ ],
+ "outputs": {
+  "diag.json": "3c7fbe587753b671549c879fd0300c6bffd91bab8731be9ce75bb5685b7837b2",
+  "extension_linear.json": "951a53edb1347093ed8030d4310a47b38ae57da0e866386d7b2e68cc4b6e637a",
+  "extension_linear_posthoc.json": "a3a76adabde6a81d54758fa6fcd37fec44c714ccd67842b9d3703eb6c02a6e36",
+  "public/optdigits_anchor_k256_r1_16.json": "80f8998573d3b0757c56ff5fe6da502733149b6667d6892322d06e3a2cf4cbf4",
+  "public/optdigits_anchor_k256_r1_2.json": "ab14290c82f3a361816eddca86d213345fd58a34ee6e0854f83c4a123f753cd7",
+  "public/optdigits_anchor_k256_r1_32.json": "7f5e835487941930b23594ba870dac7ee9632a2f7c12bc2716266b1f97425f7f",
+  "public/optdigits_anchor_k256_r1_4.json": "4513f3eaa8b4e0df7959b25c577b1aeb5778bcfeca8f77087b524f727002d11f",
+  "public/optdigits_anchor_k256_r1_8.json": "ee49725d9d049d184771b8f342eb126840272862891b2e41ce6783cbe8abb92c",
+  "public/optdigits_pca_d8.json": "b0631bab84e306c43a5edcff5931c2cbc10e3582ef52af56fa4beadf1a5c449f",
+  "public/pendigits_anchor_k256_r1_16.json": "293228c295ad7642cb22a114a21527352796d6ada765ca18d9136c72d53eb678",
+  "public/pendigits_anchor_k256_r1_2.json": "99be32bb3c32e8fd3992605e607c3a4006bb0d3e98af2e4ade369a043e8a87c2",
+  "public/pendigits_anchor_k256_r1_32.json": "9dfaa5f3d74d604bb8801573a72cfe38b7f285a25fc975aee8451f5d1ae3babd",
+  "public/pendigits_anchor_k256_r1_4.json": "c061ce94136bfe280bd94d92acae5b3447216108c641e8d88bcc1a35a526aa1c",
+  "public/pendigits_anchor_k256_r1_8.json": "4cfdfe7c0a45f9cd00e671c76515462a4821b82feb6458fb7118ded95565c239",
+  "public/pendigits_pca_d8.json": "70ba284923ee0ed9d944aaed9b07f8eea19b64a1fb23c4d5fda929f3525cf67b",
+  "stage6_configs.csv": "e63d9924e4c61c04f7597b7fd311499499cee6e40587fed4f92669b37e13fc04",
+  "stage6_summary.json": "9b6891e27ae77a65aa1572e77bd454abe4437062488ff088e3c90f072c072b47"
+ }
+}

@@ -1,0 +1,15 @@
+{
+  "release": "0.1.0",
+  "date": "2026-10-27",
+  "fresh_extraction_manifest_check": "passed",
+  "fresh_extraction_tests": 121,
+  "fresh_extraction_tests_passed": 121,
+  "fresh_extraction_actual_he_integration": true,
+  "fresh_extraction_toy_rows": 129,
+  "fresh_extraction_toy_matches_recorded_counts": true,
+  "pdf_pages": 54,
+  "pdf_bookmarks": 137,
+  "pdf_links": 70,
+  "pdf_visual_review": "all original pages reviewed; all changed pages re-rendered and inspected; orphan pages and broken identifier wraps corrected",
+  "notes": "Final packaging adds this check record; plotting-label layout received a separate rendered smoke check."
+}

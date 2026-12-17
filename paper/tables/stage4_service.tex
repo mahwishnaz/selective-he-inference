@@ -1,0 +1,32 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Warm service cost per batch on real OpenFHE (Stage 4 campaign), OptDigits MLP, seconds of single-thread work on one host. Batch 1 = one request (8 slots), batch 16 = 16 requests (16 slots).}
+\label{tab-stage4-service}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Batch 1} & \multicolumn{2}{c}{Batch 16} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Phase (mean s) & Fast & Prec. & Fast & Prec. \\
+\midrule
+C: pack, encrypt & 1.000 & 1.488 & 1.000 & 1.486 \\
+C: serialize inputs & 0.062 & 0.143 & 0.064 & 0.143 \\
+S: deserialize inputs & 0.436 & 0.595 & 0.436 & 0.595 \\
+S: first affine & 0.625 & 1.114 & 0.626 & 1.114 \\
+S: activation poly. & 0.606 & 4.346 & 0.605 & 4.342 \\
+S: output affine & 0.675 & 0.983 & 0.674 & 0.982 \\
+S/C: outputs (de)ser. & 0.073 & 0.095 & 0.073 & 0.095 \\
+C: decrypt, decode & 0.109 & 0.161 & 0.109 & 0.160 \\
+C: gate, driver I/O & 0.014 & 0.032 & 0.032 & 0.051 \\
+\midrule
+Service time $S$, mean & 3.60 & 8.96 & 3.62 & 8.97 \\
+Service time $S$, sd & 0.035 & 0.039 & 0.029 & 0.028 \\
+Server work (S rows) & 2.35 & 7.04 & 2.35 & 7.04 \\
+Ciphertext MB (in+out) & 256 & 401 & 256 & 401 \\
+Batches measured & 80 & 80 & 40 & 40 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize C: client side, S: server side (same host). Contexts and keys are built once per server (cold setup, separate: fast 0.14\,s, precise 0.19\,s; evaluation keys 15.7 and 23.6\,MB). $S$ runs from input export to the end of the client gate and includes encryption, serialization and deserialization of every ciphertext (no network; bytes are what would cross a link). Input-side work (pack, encrypt, serialize, deserialize) is 41\,\% of the fast batch time. Server RSS after both setups 122\,MiB; peak 811\,MiB. HEStd\_128\_classic, FLEXIBLEAUTO, $N=2^{15}$; OpenFHE 1.5.1, OpenMP off. Evidence: measured cost (COST), validation rows only.\end{minipage}
+\end{table}

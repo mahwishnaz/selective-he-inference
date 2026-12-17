@@ -1,0 +1,11 @@
+{
+  "dataset": "synthetic", "output": "runs/synthetic_pilot",
+  "data_options": {"seed": 42, "n_train": 1200, "n_test": 400},
+  "training": {"hidden": 8, "epochs": 80, "batch_size": 128, "learning_rate": 0.01, "l2": 0.0001, "seed": 7, "weight_bits": 16},
+  "fast": {"degree": 2, "eta": "1/65536", "coefficient_bits": 24},
+  "precise": {"degree": 6, "eta": "1/1048576", "coefficient_bits": 24},
+  "development_limit": 96, "evaluation_limit": 128, "evaluation_role": "val", "subset_seed": 101,
+  "backend": "bounded", "noise_seed": 11,
+  "compiler": {"max_bytes": 16384, "max_verify_calls": 65, "max_depth": 5, "bound_bits": 20, "subdivisions": 1, "max_features": 2, "thresholds_per_feature": 1, "seed": 0, "lookahead": true},
+  "methods": ["global_uniform", "global_coordinate", "global_pair_abs", "global_pair_interval", "uniform", "width", "dense_greedy", "sparse_single", "sparse_bundle"]
+}

@@ -1,0 +1,38 @@
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Value of selection on a request stream (Stage 4, trace-driven simulation on measured warm OpenFHE batches), OptDigits MLP. Final states per 512 attempted requests, retried requests, work and server work per attempted request (s; ratio to P1 in parentheses), ciphertext MB per request, throughput (requests/s) and arrival-to-response latency (s). Means over 5 seeds.}
+\label{tab-stage4-policies}
+\begin{tabular}{@{}cclrrrrrrrrrr@{}}
+\toprule
+$b$ & $\rho$ & Policy & Fast & Prec. & Inc. & Retr. & Work/req & Server/req & MB/req & Thru. & Mean lat. & p95 lat. \\
+\midrule
+16 & 0.3 & P1 always precise & 0 & 268 & 244 & 0 & 1.38 (1.00) & 1.08 & 62 & 0.544 & 14.8 & 19.0 \\
+16 & 0.3 & P2 selective, batch-local & 8 & 260 & 244 & 504 & 1.76 (1.28) & 1.31 & 92 & 0.544 & 18.8 & 24.5 \\
+16 & 0.3 & P3 selective, pooled & 8 & 260 & 244 & 504 & 1.25 (0.91) & 0.91 & 69 & 0.539 & 24.9 & 35.7 \\
+16 & 0.3 & Oracle, batch-local$^\dagger$ & 484 & 0 & 28 & 28 & 0.96 (0.70) & 0.68 & 57 & 0.546 & 10.1 & 15.9 \\
+16 & 0.3 & Oracle, pooled$^\dagger$ & 484 & 0 & 28 & 28 & 0.86 (0.62) & 0.60 & 52 & 0.542 & 10.9 & 21.6 \\
+\midrule
+16 & 0.7 & P1 always precise & 0 & 268 & 244 & 0 & 0.68 (1.00) & 0.53 & 30 & 1.256 & 14.2 & 18.9 \\
+16 & 0.7 & P2 selective, batch-local & 8 & 260 & 244 & 504 & 0.83 (1.23) & 0.62 & 43 & 1.182 & 27.8 & 40.7 \\
+16 & 0.7 & P3 selective, pooled & 8 & 260 & 244 & 504 & 0.80 (1.19) & 0.60 & 42 & 1.180 & 31.3 & 43.5 \\
+16 & 0.7 & Oracle, batch-local$^\dagger$ & 484 & 0 & 28 & 28 & 0.61 (0.91) & 0.45 & 34 & 1.260 & 11.2 & 19.1 \\
+16 & 0.7 & Oracle, pooled$^\dagger$ & 484 & 0 & 28 & 28 & 0.50 (0.74) & 0.36 & 29 & 1.224 & 10.7 & 19.7 \\
+\midrule
+16 & 1.1 & P1 always precise & 0 & 268 & 244 & 0 & 0.57 (1.00) & 0.45 & 26 & 1.703 & 29.1 & 47.3 \\
+16 & 1.1 & P2 selective, batch-local & 8 & 260 & 244 & 504 & 0.79 (1.38) & 0.59 & 41 & 1.249 & 86.7 & 155.7 \\
+16 & 1.1 & P3 selective, pooled & 8 & 260 & 244 & 504 & 0.79 (1.38) & 0.59 & 41 & 1.246 & 86.8 & 152.9 \\
+16 & 1.1 & Oracle, batch-local$^\dagger$ & 484 & 0 & 28 & 28 & 0.56 (0.98) & 0.41 & 31 & 1.678 & 31.0 & 52.0 \\
+16 & 1.1 & Oracle, pooled$^\dagger$ & 484 & 0 & 28 & 28 & 0.41 (0.72) & 0.29 & 24 & 1.876 & 10.2 & 18.5 \\
+\midrule
+1 & 0.5 & P1 always precise & 0 & 268 & 244 & 0 & 8.96 (1.00) & 7.04 & 401 & 0.058 & 13.6 & 28.5 \\
+1 & 0.5 & P2 selective, batch-local & 8 & 260 & 244 & 504 & 12.42 (1.39) & 9.28 & 650 & 0.058 & 26.7 & 63.5 \\
+1 & 0.5 & P3 selective, pooled & 8 & 260 & 244 & 504 & 12.42 (1.39) & 9.28 & 650 & 0.058 & 26.7 & 63.5 \\
+1 & 0.5 & Oracle, batch-local$^\dagger$ & 484 & 0 & 28 & 28 & 4.09 (0.46) & 2.73 & 278 & 0.058 & 4.9 & 12.6 \\
+1 & 0.5 & Oracle, pooled$^\dagger$ & 484 & 0 & 28 & 28 & 4.09 (0.46) & 2.73 & 278 & 0.058 & 4.9 & 12.6 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize $\rho$: arrival rate as a fraction of P1's full-batch capacity $b/\bar P_b$. Stream: 512 requests (4 permutations of the 128 validation rows), Poisson arrivals; wait limit $W=10$\,s at $b=16$. Fast and precise artifacts: root table and precise global table; the proposed and the best simple selective policy use the same root artifact (Stage 3), so they tie and are reported once as P2/P3. Largest mean count over all 90 policy/load cells: UNSUPPORTED 0, EXECUTION\_FAILURE 0. Accepted-set overlap with P1 at $b=16$: P2 0 extra / 0 missing rows at most, P3 0 / 0; accepted disagreements with the reference (client-verifiable policies): 0. $^\dagger$Oracle: the fast gate accepts exactly the inputs whose fast winner equals the reference winner; it is \emph{not} client-verifiable and only shows the ceiling. Evidence: COST-SIM (validated against real wall-clock runs, Table~\ref{tab-stage4-live}); final states from measured CKKS scores (EMPIRICAL\_HE).\end{minipage}
+\end{table*}

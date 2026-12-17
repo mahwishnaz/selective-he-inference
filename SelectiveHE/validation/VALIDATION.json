@@ -1,0 +1,12 @@
+{
+  "release": "0.1.0",
+  "date": "2026-10-27",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "tests": 121,
+  "passed": 121,
+  "skipped": 0,
+  "actual_openfhe_integration": true,
+  "scope": "release validation; actual HE allowance remains empirical/assumed",
+  "openfhe_commit": "1306d14f8c26bb6150d3e6ad54f28dfe1007689e"
+}

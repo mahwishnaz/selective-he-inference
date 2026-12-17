@@ -1,0 +1,1 @@
+OptDigits seed7 ORACLE_P3 DES replicates (draw seeds 20000-20199): 30/200 end with makespan <170 s (live branch, 3-row final retry); 170/200 end >190 s (1-row retry waits W=30 s). Last arrival 149.610 s; DES retry deadline range 149.442-149.759 s; live deadline 149.687 s.

@@ -1,0 +1,31 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{What the compiler adds (Stage 3): validation inputs accepted by the fast gate, of 128, for every method, budget and verifier arm. Each cell is the range over 3 byte budgets $\times$ 2 proof-call budgets $\times$ 2 verifier arms; a single number means all 12 compiles agree.}
+\label{tab-stage3-coverage}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{OptDigits} & \multicolumn{2}{c}{PenDigits} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Pilot & Deep & Pilot & Deep \\
+\midrule
+Global uniform & 0 & 0 & 0 & 0 \\
+Global coordinate & 0 & 0 & 0 & 0 \\
+Global abs.\ pair & 2 & 2 & 0 & 0 \\
+Global dir.\ pair & 2 & 2 & 0 & 0 \\
+\midrule
+Uniform tree & 2 & 2 & 0 & 0 \\
+Width-priority tree & 2 & 2 & 0 & 0 \\
+Adaptive dense & 2 & 2 & 0 & 0 \\
+Sparse single-pair & 2 & 2 & 0 & 0 \\
+Sparse bundle (prop.) & 2 & 2 & 0 & 0 \\
+\midrule
+Adaptive dense, no lookahead & 2 & 2 & 0 & 0 \\
+Sparse single, no lookahead & 2 & 2 & 0 & 0 \\
+Sparse bundle, no lookahead & 2 & 2 & 0 & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Pilot: depth 4, 4 candidate features; deep: depth 10, 16. Bytes 8{,}192, 32{,}768, 131{,}072; proof calls 33, 129. Construction on 64 development rows, reporting on the frozen validation subset (official test untouched). Arm A: starter interval verifier; Arm B (extension): interval $\cap$ linear class-gap bound. Root baseline: global absolute pair. Development rows rescued by installed actions: 0; blocking pairs removed: 0. Owner recheck with the arm's verifier: 576 of 576 re-established; pointwise violations 0; accepted disagreements 0. Evidence: VERIFIED\_APPROXIMATION (Arm B: extension verifier), ideal polynomial scores; no HE execution.\end{minipage}
+\end{table}

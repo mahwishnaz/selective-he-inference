@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper and this release."
+title: "Selective and one-pass homomorphic inference with client-checkable class-margin bounds: code, frozen records and measurements"
+version: 2.0.0
+date-released: 2026-12-17
+license: MIT
+doi: 10.5281/zenodo.25035443
+authors:
+  - family-names: Naz
+    given-names: Mahwish
+    affiliation: "Department of AI, Gachon University, Seongnam-si, Republic of Korea"
+  - family-names: Oh
+    given-names: Hyunyoung
+    affiliation: "Department of Smart Security, Gachon University, Seongnam-si, Republic of Korea"
+preferred-citation:
+  type: unpublished
+  title: "One-Pass Homomorphic Inference with Compressed Class-Margin Certificates"
+  authors:
+    - family-names: Naz
+      given-names: Mahwish
+    - family-names: Oh
+      given-names: Hyunyoung

@@ -1,0 +1,8289 @@
+{
+ "schema": "stage4b-summary-v1",
+ "W": [
+  10,
+  30,
+  90
+ ],
+ "rhos": [
+  0.1,
+  0.3,
+  0.5,
+  0.7,
+  0.9,
+  1.1,
+  1.5,
+  2.0,
+  3.0
+ ],
+ "agg": {
+  "10|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 3.2168850923620993,
+    "sd": 0.11905018597951267,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 2.5238409920027345,
+    "sd": 0.09315447394315764,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 15.740022567953787,
+    "sd": 0.12056947887725764,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 19.00607917038724,
+    "sd": 0.008233832676855757,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18335072957589701,
+    "sd": 0.013742524404823852,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 2.7917365762449244,
+    "sd": 0.10397821430180855,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 143689388.4421875,
+    "sd": 5296448.557779859,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.3772681614414979,
+    "sd": 0.08473475182612472,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.0805389232515625,
+    "sd": 0.06645509640945325,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.76592415378867,
+    "sd": 0.14132769193493608,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 18.983881760574878,
+    "sd": 0.005620852727926288,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5444651905537652,
+    "sd": 0.04173982207997904,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 6.534268513983667,
+    "sd": 0.4128268649939542,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 61514084.59453125,
+    "sd": 3777721.866928846,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.8971160808279819,
+    "sd": 0.05461126032600219,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.7038612729292969,
+    "sd": 0.04281311374147228,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.40169290547485,
+    "sd": 0.2414700065323455,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 18.96584224394518,
+    "sd": 0.0021820964838790043,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8985641245699492,
+    "sd": 0.07100616440160289,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 10.029791089413731,
+    "sd": 0.6125395688089321,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 40070243.4,
+    "sd": 2437462.18447666,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.6764620768897658,
+    "sd": 0.04228604050068594,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.530657137871875,
+    "sd": 0.03312147052914001,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.172494219873927,
+    "sd": 0.16168763494556582,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 18.884836077458527,
+    "sd": 0.1205547007823947,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.256426436298955,
+    "sd": 0.09161148642170507,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.306449864498646,
+    "sd": 0.845641851891521,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 30209206.93828125,
+    "sd": 1884803.2253762803,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.6029124236778444,
+    "sd": 0.023566634662770026,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.4729215636453125,
+    "sd": 0.01840725079898237,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 15.502569792858038,
+    "sd": 1.3129289252230016,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 20.99001861779551,
+    "sd": 1.8549621685872026,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5608743632662978,
+    "sd": 0.0983572174340447,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.901933621933622,
+    "sd": 0.5838522359172726,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 26922194.784375,
+    "sd": 1049997.5170003395,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.5714195837161242,
+    "sd": 0.009687263364403943,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.44819647983203126,
+    "sd": 0.007524996751689592,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 29.12619042212896,
+    "sd": 7.005995553479563,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 47.29263861051696,
+    "sd": 12.719789293334363,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7027210854655654,
+    "sd": 0.041422005377971916,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.709090909090909,
+    "sd": 0.26556245212371665,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25513475.28984375,
+    "sd": 428659.6913066895,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 59.34044861246057,
+    "sd": 6.541080849995534,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 106.10442263669113,
+    "sd": 11.667530149191975,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7517318454051263,
+    "sd": 0.007092464738064301,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 81.52137180704217,
+    "sd": 4.900219582512322,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 148.90883233078256,
+    "sd": 8.872321661090327,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7594055632289176,
+    "sd": 0.00545255785705492,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 103.70229500162377,
+    "sd": 3.259372503655344,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 191.9748295192941,
+    "sd": 5.926833448962351,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.767149408625531,
+    "sd": 0.0037850297128662436,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 4.337816752507024,
+    "sd": 0.19777347920385335,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 3.2325086771597658,
+    "sd": 0.14687210409122678,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 19.60058512361661,
+    "sd": 0.08972625197621875,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 24.48332447270429,
+    "sd": 0.07896792046661899,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.1831550653925529,
+    "sd": 0.013572321233870668,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 2.8797491744316615,
+    "sd": 0.13328528388533836,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 226428747.78984374,
+    "sd": 10248426.217763005,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.7562847117016644,
+    "sd": 0.11260011144553089,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.3089556339222657,
+    "sd": 0.08362181652084304,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 18.809695022996106,
+    "sd": 0.2019523751516953,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 24.49716392466913,
+    "sd": 0.10656280157926622,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5439876130852135,
+    "sd": 0.038576135564390206,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 7.138599901050805,
+    "sd": 0.4649707903860398,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 91574089.5234375,
+    "sd": 5849329.212910469,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.097130222784108,
+    "sd": 0.08308121060536293,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.8176704889386719,
+    "sd": 0.06168889403653087,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 19.02616463110459,
+    "sd": 0.1382395930667471,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 24.753810985153432,
+    "sd": 0.16045213612005202,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8945703820694113,
+    "sd": 0.07187685533912662,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 11.443162007475763,
+    "sd": 0.879739029217255,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 57201742.1953125,
+    "sd": 4311353.361069937,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.827905695726804,
+    "sd": 0.032448916206980365,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.616921677221875,
+    "sd": 0.02415032055327155,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 27.816485849578505,
+    "sd": 4.568510318261061,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 40.65042561975802,
+    "sd": 8.866883529176928,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1823734724608477,
+    "sd": 0.04717043628103261,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.092337985397688,
+    "sd": 0.5867225156327667,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 43193674.85390625,
+    "sd": 1678843.0744891108,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7920723571483904,
+    "sd": 0.011143794058974083,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5903465614515625,
+    "sd": 0.008149050744416266,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 60.06269137611443,
+    "sd": 10.620911455797158,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 104.292668589928,
+    "sd": 18.54802968282832,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.237541560284405,
+    "sd": 0.019811394821028352,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.77878787878788,
+    "sd": 0.21513684328975224,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41298118.8046875,
+    "sd": 573573.9191934386,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 86.71651379956356,
+    "sd": 8.891853317806707,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 155.69330296321598,
+    "sd": 15.866003299600095,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2488513452080674,
+    "sd": 0.00477171132630145,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 118.97967473208246,
+    "sd": 6.5051352008896535,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 217.87480544858383,
+    "sd": 11.863047149388802,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2545258554236223,
+    "sd": 0.003560478094468316,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 141.16059777295763,
+    "sd": 4.864273693003491,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 261.0075919028424,
+    "sd": 8.867602005466761,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2584582438776455,
+    "sd": 0.0027174989258496466,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 163.3415208900119,
+    "sd": 3.223424730915894,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 304.17160242640966,
+    "sd": 5.849265468895089,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2624163195359546,
+    "sd": 0.001870445460583076,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 3.0592943551189817,
+    "sd": 0.1546584836781794,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 2.24106792086875,
+    "sd": 0.11517537377692749,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 27.774912492736405,
+    "sd": 0.36105580835362433,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 39.34759027192237,
+    "sd": 0.8412165933185469,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18290311487902908,
+    "sd": 0.013702123593970142,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 3.7279155798747774,
+    "sd": 0.17279968876883128,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 167011344.45703125,
+    "sd": 7990643.663145599,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.252498110025408,
+    "sd": 0.06955823770891521,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.9121074982585937,
+    "sd": 0.050831372239913436,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 24.891944621462248,
+    "sd": 0.5331484802022993,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 35.71057468046284,
+    "sd": 0.5275397656448447,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5387408194143536,
+    "sd": 0.04058815520097503,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 8.855590597421743,
+    "sd": 0.4822340353393238,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 69364889.77734375,
+    "sd": 3787021.4390681107,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.9218159729294712,
+    "sd": 0.036717644508726846,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6792024790460938,
+    "sd": 0.026258111586402892,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 24.24603834490931,
+    "sd": 0.5444771837500303,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 34.07510200160699,
+    "sd": 0.7124238274148466,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8863209241797624,
+    "sd": 0.06901144366575876,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 12.752395938529949,
+    "sd": 0.5757295897820186,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 49562402.33671875,
+    "sd": 2084243.3718755636,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.8047195816829117,
+    "sd": 0.01336907671063676,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5985224400957031,
+    "sd": 0.00955708009014684,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 31.31394467726935,
+    "sd": 4.880667249832087,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 43.46880385019192,
+    "sd": 9.033522520621354,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1801787275700362,
+    "sd": 0.04270051152258277,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.35216668610874,
+    "sd": 0.30051455996474497,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 42197989.80234375,
+    "sd": 753694.366896017,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7912320051038477,
+    "sd": 0.004083704988702832,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5893504861492187,
+    "sd": 0.0025999404492560683,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 62.19045930769638,
+    "sd": 8.766474472456078,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 104.47169189809945,
+    "sd": 16.75583132086708,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2298012327508347,
+    "sd": 0.014758783224052061,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.728461538461538,
+    "sd": 0.13377070154453122,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41341565.74921875,
+    "sd": 273822.0245894481,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 86.76829780145626,
+    "sd": 8.776675354182338,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 152.89432489648644,
+    "sd": 15.547532233230145,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.245974909206499,
+    "sd": 0.004819110061876649,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 119.0314554621149,
+    "sd": 6.390093102385122,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 214.9979943917412,
+    "sd": 10.950672474650371,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.251623161930142,
+    "sd": 0.0036111157576127267,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 141.2123791904071,
+    "sd": 4.749402174103436,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 256.93117255912557,
+    "sd": 7.94239410919704,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2555372659038564,
+    "sd": 0.0027690076524390533,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 163.39330169337018,
+    "sd": 3.108901257852284,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 298.40631438608233,
+    "sd": 5.261334070397975,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2594768834678516,
+    "sd": 0.0019197527290913746,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "10|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.6972184706899498,
+    "sd": 0.061268717270572114,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.1579346193078124,
+    "sd": 0.04120138054791107,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 11.672948198101501,
+    "sd": 0.16492216678153573,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 23.77090011501077,
+    "sd": 0.9881685141952425,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18371527171158303,
+    "sd": 0.013708278481419601,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 2.6475283110846086,
+    "sd": 0.1011697320145883,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 108926550.74765626,
+    "sd": 3991285.8618526906,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.8579274613646704,
+    "sd": 0.052929482560606145,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6004825833929688,
+    "sd": 0.03748941409550451,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.851537722599865,
+    "sd": 0.22086866898835533,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 21.574036669860014,
+    "sd": 0.7560260304765278,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5418777425635375,
+    "sd": 0.03691043872716894,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 5.773527168108803,
+    "sd": 0.351394017761916,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 52151378.67890625,
+    "sd": 3120296.3081995747,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.6233827844931511,
+    "sd": 0.039308694836235565,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.44186969014960936,
+    "sd": 0.028077281004684432,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.499747461864027,
+    "sd": 0.21902475762817003,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 18.046064028620634,
+    "sd": 2.152404164379808,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8930842748182606,
+    "sd": 0.06002543429741432,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 8.360854845189996,
+    "sd": 0.5457562523186857,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 36861914.94375,
+    "sd": 2298872.123246664,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.4992371476495464,
+    "sd": 0.025484179370519663,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.3556620211296875,
+    "sd": 0.018189560794251564,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.66066226586421,
+    "sd": 0.34441899916917357,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 19.685797714484142,
+    "sd": 1.4792253518398069,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2243643115933198,
+    "sd": 0.06826068414319464,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 10.654348748114877,
+    "sd": 0.5782945590072408,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 29184453.6328125,
+    "sd": 1498331.8188840905,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.44585789501361434,
+    "sd": 0.012291354532866804,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.31719477304453125,
+    "sd": 0.008848042846042375,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.531776440283837,
+    "sd": 0.31994320739141724,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 19.17355298275634,
+    "sd": 0.9258332067131914,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5568795023596476,
+    "sd": 0.10011011246094638,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 11.84806996888403,
+    "sd": 0.2982548511265746,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 26132516.53125,
+    "sd": 673759.0143090443,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.40919214337918675,
+    "sd": 0.01609057785269708,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.28965747209921877,
+    "sd": 0.012314993709142739,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.16082572595859,
+    "sd": 0.3889271106750556,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 18.5309492272237,
+    "sd": 2.080158232294898,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.876063553521618,
+    "sd": 0.12024727685592873,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 12.623376623376624,
+    "sd": 0.3200975985419801,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 24280407.4265625,
+    "sd": 762874.4652465848,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.3630299202777678,
+    "sd": 0.008022953453414415,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.2539207297238281,
+    "sd": 0.006195133163953435,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 12.210373431583013,
+    "sd": 2.01005752990129,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 20.86972105375347,
+    "sd": 3.2764547192916167,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.5017228930449305,
+    "sd": 0.12088723561452108,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.569230769230769,
+    "sd": 0.15480470613460107,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 22102157.76796875,
+    "sd": 349999.17233344645,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.35606617032353827,
+    "sd": 0.00966830906304217,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.24846743971601562,
+    "sd": 0.007534786624764838,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 24.113934728737394,
+    "sd": 5.160416377673232,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 44.003155574040036,
+    "sd": 8.876936862323683,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.666892103191275,
+    "sd": 0.07627357401715933,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.707692307692309,
+    "sd": 0.18959626990563472,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 21789108.99140625,
+    "sd": 428659.6913066895,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "10|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.34903816063288107,
+    "sd": 0.0002848662447590105,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.242992389671875,
+    "sd": 0.00012106941554980704,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 41.745318717876295,
+    "sd": 3.8631269647401005,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 79.30883115489475,
+    "sd": 7.958524731096657,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.7649751091533536,
+    "sd": 0.08532797878065707,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.846153846153847,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 21476060.21484375,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.3772681614414979,
+    "sd": 0.08473475182612472,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.0805389232515625,
+    "sd": 0.06645509640945325,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 26.355126658180428,
+    "sd": 0.42217580318286707,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 38.983881760574874,
+    "sd": 0.005620852727926288,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.1826575428996131,
+    "sd": 0.014093950749020631,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 6.534268513983667,
+    "sd": 0.4128268649939542,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 61514084.59453125,
+    "sd": 3777721.866928846,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.6029124236778444,
+    "sd": 0.023566634662770026,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.4729215636453125,
+    "sd": 0.01840725079898237,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 22.311906391787268,
+    "sd": 0.4828981443009628,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 37.084839729653744,
+    "sd": 1.2585738507568056,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5400153240416048,
+    "sd": 0.04542966872880222,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.901933621933622,
+    "sd": 0.5838522359172726,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 26922194.784375,
+    "sd": 1049997.5170003395,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5643981289877047,
+    "sd": 0.007855382737181423,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.44269362123476563,
+    "sd": 0.006084586911301178,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 17.328051800046808,
+    "sd": 0.8233884053717303,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 27.521260003878798,
+    "sd": 2.115823302712558,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.9009961397489369,
+    "sd": 0.07762334361094209,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.903030303030302,
+    "sd": 0.2168308341817976,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25200426.51328125,
+    "sd": 349999.17233344645,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.98715582043416,
+    "sd": 0.5159541889411053,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 22.044546512894282,
+    "sd": 1.2438069052335288,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2633828806467553,
+    "sd": 0.09341550459976661,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 15.327507181940383,
+    "sd": 0.6998545735003708,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 21.321007289340237,
+    "sd": 1.0211511264869038,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5977968552324822,
+    "sd": 0.09726802985419437,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 28.863631693772867,
+    "sd": 7.254005745789825,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 46.99026829812627,
+    "sd": 13.086682394149035,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7276040656154361,
+    "sd": 0.0227320382787279,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 59.34044861246057,
+    "sd": 6.541080849995534,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 106.10442263669113,
+    "sd": 11.667530149191975,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7517318454051263,
+    "sd": 0.007092464738064301,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 81.52137180704217,
+    "sd": 4.900219582512322,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 148.90883233078256,
+    "sd": 8.872321661090327,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7594055632289176,
+    "sd": 0.00545255785705492,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 103.70229500162377,
+    "sd": 3.259372503655344,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 191.9748295192941,
+    "sd": 5.926833448962351,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.767149408625531,
+    "sd": 0.0037850297128662436,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.9332705259621434,
+    "sd": 0.11922701467541784,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.440904799476172,
+    "sd": 0.0885427515530025,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 29.836749916905877,
+    "sd": 0.42538482597653615,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 42.61010011443868,
+    "sd": 0.007946049619826005,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18242334502060234,
+    "sd": 0.014059423092056583,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 6.48321954121817,
+    "sd": 0.409601655111189,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 100808451.4921875,
+    "sd": 6190879.602346045,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.8461168439242102,
+    "sd": 0.033159714933962255,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6306613048492188,
+    "sd": 0.024550830950430563,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 25.79212411260956,
+    "sd": 0.4850520779502127,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 40.70161759658852,
+    "sd": 1.2784483043534374,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.537962582160131,
+    "sd": 0.045064463655033665,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.785512265512265,
+    "sd": 0.5792908903241688,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 44119729.40625,
+    "sd": 1720721.7575803157,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7920723571483904,
+    "sd": 0.011143794058974083,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5903465614515625,
+    "sd": 0.008149050744416266,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 20.976666342487576,
+    "sd": 0.8583659961278345,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 31.103078951052293,
+    "sd": 2.153277694740055,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8952141804407169,
+    "sd": 0.07659819247213215,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.77878787878788,
+    "sd": 0.21513684328975224,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41298118.8046875,
+    "sd": 573573.9191934386,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 27.26589114457461,
+    "sd": 4.832670035732389,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 39.85967919330421,
+    "sd": 9.277034642282546,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2025336157315372,
+    "sd": 0.0399286731548659,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 59.92958632025802,
+    "sd": 10.767622771650359,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 103.98149708942357,
+    "sd": 18.92841749868664,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2438585969832725,
+    "sd": 0.006335944159108094,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 86.71651313063039,
+    "sd": 8.8918533801902,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 155.6933017570601,
+    "sd": 15.866003622680255,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2488513490642073,
+    "sd": 0.004771711060849032,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 118.97967493729303,
+    "sd": 6.505135227664788,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 217.87480544662805,
+    "sd": 11.863047328930652,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2545258554952536,
+    "sd": 0.0035604779189277276,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 141.16059807775295,
+    "sd": 4.864273169246397,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 261.007592075789,
+    "sd": 8.867601252551887,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2584582433685885,
+    "sd": 0.0027175010782709407,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 163.34152057632537,
+    "sd": 3.2234253121434144,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 304.1716015578582,
+    "sd": 5.849266550057158,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2624163223082312,
+    "sd": 0.001870443411292251,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4825989208378814,
+    "sd": 0.09116309805961623,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 1.0898784702589843,
+    "sd": 0.06725910656585274,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 51.830978176125086,
+    "sd": 0.8435685156938435,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 76.97871104094995,
+    "sd": 0.9989225177373837,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18092961954523482,
+    "sd": 0.013819195213743415,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 7.85006148823013,
+    "sd": 0.4753870927293855,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 80156152.40390626,
+    "sd": 4831077.652111859,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.8166046994305362,
+    "sd": 0.02246718134442572,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6076497013601563,
+    "sd": 0.01643681949804408,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 38.10366354358044,
+    "sd": 2.3863225684206477,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 62.181697252222435,
+    "sd": 1.306256579454725,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5262084987115982,
+    "sd": 0.03861746151661534,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.174998585666982,
+    "sd": 0.453106144204861,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 42767548.63359375,
+    "sd": 1216402.053701583,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7883943203663876,
+    "sd": 0.003235115320766194,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5875114550996093,
+    "sd": 0.0021001243773234326,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 32.08483361642808,
+    "sd": 1.7634189042867974,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 46.87069853855406,
+    "sd": 1.626062543498737,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.857553911574778,
+    "sd": 0.05924983194190529,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.826153846153845,
+    "sd": 0.10922332043941302,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41141594.41640625,
+    "sd": 223574.7468599921,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 34.609603599610054,
+    "sd": 2.3445644844621087,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 47.5686745937095,
+    "sd": 6.114228211684238,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1273996083381184,
+    "sd": 0.03980061801911283,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 62.120894232200655,
+    "sd": 9.334668786256506,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 104.17963677263906,
+    "sd": 17.258617979993115,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1783542434475496,
+    "sd": 0.00838511350733149,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 87.08080189019064,
+    "sd": 8.776678294901545,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 152.8943323696982,
+    "sd": 15.547537876644691,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1881460940818747,
+    "sd": 0.004382520503326325,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 119.3439640023913,
+    "sd": 6.390092862598389,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 214.9980099032912,
+    "sd": 10.950671864260048,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1932813956174233,
+    "sd": 0.0032825183617954785,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 141.52488771454486,
+    "sd": 4.749400169293815,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 256.93118725120485,
+    "sd": 7.94239147662243,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1968387380099554,
+    "sd": 0.0025162784836623843,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 163.70580960708367,
+    "sd": 3.1089019753782616,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 298.4063282894245,
+    "sd": 5.26133500230342,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2004181848764603,
+    "sd": 0.0017439895198235911,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "30|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.902251948157027,
+    "sd": 0.05209268300809369,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6335555085234374,
+    "sd": 0.03695393642628123,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 23.38482614518191,
+    "sd": 0.5006545179475153,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 44.31128670701592,
+    "sd": 3.04617024465194,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18212891564578138,
+    "sd": 0.013211364888325743,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 5.559856707078085,
+    "sd": 0.33667713444289593,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 54459969.17109375,
+    "sd": 3113381.0965176923,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.4711372744794062,
+    "sd": 0.019399902803881815,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.33645784527890626,
+    "sd": 0.014056026149507898,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 18.727594650294343,
+    "sd": 0.5614812726696612,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 34.41046285328442,
+    "sd": 1.541816730278341,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5344940242081457,
+    "sd": 0.0393959462404373,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 11.405989352262644,
+    "sd": 0.44314501439270626,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 27371619.86015625,
+    "sd": 1071155.65641279,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.41345624669520475,
+    "sd": 0.020756772569378776,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.2933499957265625,
+    "sd": 0.016162281050668324,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.323212950142514,
+    "sd": 0.8995631801822982,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 29.464504540661938,
+    "sd": 1.568920951285245,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.8712541635617741,
+    "sd": 0.05595724673135607,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 12.62629372895964,
+    "sd": 0.3887053846991465,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 24393484.8703125,
+    "sd": 961500.326526622,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.3700219358930553,
+    "sd": 0.014906173472288047,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.25945223979453125,
+    "sd": 0.011589658991589001,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 11.60089847182601,
+    "sd": 0.4843598357503582,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 25.697773395338068,
+    "sd": 3.3861398046424216,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2248735750308148,
+    "sd": 0.09433699387987235,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.437523452157599,
+    "sd": 0.28157641377974185,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 22415206.54453125,
+    "sd": 654788.4942631029,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.3490373582528264,
+    "sd": 0.012630172897780116,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.24295136644453125,
+    "sd": 0.009698637145605399,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.8073651423255,
+    "sd": 0.527343311907173,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 21.957457836708944,
+    "sd": 4.0871099459858025,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5313715825587875,
+    "sd": 0.1428935451407937,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.849797570850203,
+    "sd": 0.25125853129155296,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 21476060.21484375,
+    "sd": 553397.2818737403,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.3280906018340829,
+    "sd": 0.007966435604751923,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.22647193135742189,
+    "sd": 0.006151978548981501,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.147777263391534,
+    "sd": 0.3882098233819219,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 20.86513070519032,
+    "sd": 3.5307778022586613,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.8756614987893097,
+    "sd": 0.12642553625982442,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.287339971550498,
+    "sd": 0.1717605558819182,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 20536913.88515625,
+    "sd": 349999.17233344645,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.3070617075694827,
+    "sd": 0.009765555514581017,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.20993942822929687,
+    "sd": 0.007578103195803275,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.006777957392451,
+    "sd": 0.31940040258520014,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 20.18408040552354,
+    "sd": 2.2743018696009467,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.39860843788969,
+    "sd": 0.2659215426629559,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.756756756756756,
+    "sd": 0.22204968547506726,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 19597767.55546875,
+    "sd": 428659.6913066895,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.2931028708742815,
+    "sd": 0.007877457037091067,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.19898225269960937,
+    "sd": 0.006137137089160368,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 12.4684097538619,
+    "sd": 1.2344204524385727,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 21.951009387432936,
+    "sd": 2.887374295103889,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.862138647633696,
+    "sd": 0.1511591341957168,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.085714285714285,
+    "sd": 0.1916629694999821,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 18971670.00234375,
+    "sd": 349999.17233344645,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "30|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.2860602013332027,
+    "sd": 0.009593384411669488,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.19347882979140626,
+    "sd": 0.007558809947108159,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 26.342753777463518,
+    "sd": 3.067361765816769,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 50.453242875868554,
+    "sd": 7.098484860509359,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 3.190639243607898,
+    "sd": 0.34398576616125304,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.257142857142858,
+    "sd": 0.2347382389307856,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 18658621.22578125,
+    "sd": 428659.6913066895,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.6029124236778444,
+    "sd": 0.023566634662770026,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.4729215636453125,
+    "sd": 0.01840725079898237,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 48.98886200849854,
+    "sd": 1.4483064895770112,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 93.31780671942833,
+    "sd": 3.8013776071019536,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18115377549873238,
+    "sd": 0.015337678134487819,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.901933621933622,
+    "sd": 0.5838522359172726,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 26922194.784375,
+    "sd": 1049997.5170003395,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 22.67813235383658,
+    "sd": 1.1157573706121264,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 39.47138639359576,
+    "sd": 2.877451569037097,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5484174965502899,
+    "sd": 0.04107494332293292,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 17.20094997157789,
+    "sd": 0.671802950224753,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 27.273707659990556,
+    "sd": 1.7321858177031306,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.9081854668877117,
+    "sd": 0.06758343620494231,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 14.98715582043416,
+    "sd": 0.5159541889411053,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 22.044546512894282,
+    "sd": 1.2438069052335288,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2633828806467553,
+    "sd": 0.09341550459976661,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 15.327507181940383,
+    "sd": 0.6998545735003708,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 21.321007289340237,
+    "sd": 1.0211511264869038,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5977968552324822,
+    "sd": 0.09726802985419437,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 28.863631693772867,
+    "sd": 7.254005745789825,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 46.99026829812627,
+    "sd": 13.086682394149035,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7276040656154361,
+    "sd": 0.0227320382787279,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 59.34044861246057,
+    "sd": 6.541080849995534,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 106.10442263669113,
+    "sd": 11.667530149191975,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7517318454051263,
+    "sd": 0.007092464738064301,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 81.52137180704217,
+    "sd": 4.900219582512322,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 148.90883233078256,
+    "sd": 8.872321661090327,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.7594055632289176,
+    "sd": 0.00545255785705492,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5608992443552779,
+    "sd": 0.0001614700210854584,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.43995164736132814,
+    "sd": 9.431566380797459e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 103.70229500162377,
+    "sd": 3.259372503655344,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 191.9748295192941,
+    "sd": 5.926833448962351,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.767149408625531,
+    "sd": 0.0037850297128662436,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 16.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 25043902.125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 0,
+    "ACCEPT_PRECISE": 268,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.8461168439242102,
+    "sd": 0.033159714933962255,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6306613048492188,
+    "sd": 0.024550830950430563,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 52.46907972827637,
+    "sd": 1.4504561119855477,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 96.95460781548027,
+    "sd": 3.7976797791560033,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.18092216536826533,
+    "sd": 0.015296163983069678,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.785512265512265,
+    "sd": 0.5792908903241688,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 44119729.40625,
+    "sd": 1720721.7575803157,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 26.157897737431114,
+    "sd": 1.1157871228369713,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 43.0116206833393,
+    "sd": 2.9838854739931375,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5462747231223474,
+    "sd": 0.04073491884490652,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 20.87796094824721,
+    "sd": 0.7227610157508643,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 30.85530399256849,
+    "sd": 1.781760599331976,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.9023246572203826,
+    "sd": 0.06666035139483673,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 27.26589175494105,
+    "sd": 4.832670273688821,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 39.859679856964675,
+    "sd": 9.277035239724617,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.202533612033485,
+    "sd": 0.039928672428242384,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 59.929586346824905,
+    "sd": 10.767622781884581,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 103.98149706874821,
+    "sd": 18.928417386280007,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.243858597009941,
+    "sd": 0.006335944359048897,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 86.71651264674155,
+    "sd": 8.891852871404522,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 155.69330076762301,
+    "sd": 15.866002439231103,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2488513521318616,
+    "sd": 0.00477171426409186,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 118.97967485468617,
+    "sd": 6.505135180106371,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 217.87480540741936,
+    "sd": 11.863047125070768,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2545258556027628,
+    "sd": 0.0035604777007313994,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 141.16059815812937,
+    "sd": 4.864273530325564,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 261.0075923367456,
+    "sd": 8.86760188975597,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.258458242517776,
+    "sd": 0.002717499127272502,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7871471498419851,
+    "sd": 0.00026210072532039936,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5866738062992187,
+    "sd": 6.999659742510319e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 163.34152118612593,
+    "sd": 3.2234251139941015,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 304.17160267246504,
+    "sd": 5.849265921888685,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.2624163187481268,
+    "sd": 0.0018704446437129007,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.8292061350915901,
+    "sd": 0.017328169772090406,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.6178221024773437,
+    "sd": 0.01236016811510407,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 104.31861108735767,
+    "sd": 11.792033876360183,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 172.15774593085786,
+    "sd": 6.952411943628742,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.1762664103871235,
+    "sd": 0.01235559701891856,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.036903488668194,
+    "sd": 0.36959638032153036,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 43293660.5203125,
+    "sd": 974626.3481359167,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 46.761229551781724,
+    "sd": 3.1477808715301347,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 73.22363801655482,
+    "sd": 4.863196123442358,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.4982407764652815,
+    "sd": 0.03386572662129534,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 33.732565740451335,
+    "sd": 1.9438337142824547,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 48.97103698433075,
+    "sd": 2.9101410486538177,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.778404908526263,
+    "sd": 0.04956215695460125,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 35.54710573812023,
+    "sd": 2.344564885815135,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 47.589551650235926,
+    "sd": 6.103283139189517,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.9957306437599236,
+    "sd": 0.031052979074281194,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 63.058397785203915,
+    "sd": 9.334667791710546,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 104.17964371928102,
+    "sd": 17.258616287730263,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.0353757686507232,
+    "sd": 0.006472044207238275,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 88.0183017348997,
+    "sd": 8.77667829487208,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 152.89433267824535,
+    "sd": 15.547538590593355,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.0429312647807343,
+    "sd": 0.0033774410037992184,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 120.28146286869324,
+    "sd": 6.390092548849956,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 214.99800791352052,
+    "sd": 10.950671304556558,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.0468864652207737,
+    "sd": 0.002526912532511542,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 142.46238645100024,
+    "sd": 4.74940089370289,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 256.93118513319104,
+    "sd": 7.942392529711904,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.0496237857589255,
+    "sd": 0.0019355622713104967,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.7869738178718763,
+    "sd": 0.00021016475669230597,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.5865931693761719,
+    "sd": 8.874878403535727e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 164.64330887515706,
+    "sd": 3.1089019662889386,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 298.4063267479925,
+    "sd": 5.26133498167808,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.0523760190541687,
+    "sd": 0.0013404692688428251,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 268,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 504,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 41041608.75,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 8,
+    "ACCEPT_PRECISE": 260,
+    "INCONCLUSIVE": 244
+   }
+  },
+  "90|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.4816634299417274,
+    "sd": 0.033330166721194134,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.34470846724960935,
+    "sd": 0.025040122099840325,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 47.77484290234414,
+    "sd": 2.012640868047679,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 94.10002625820934,
+    "sd": 2.6027895265461254,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.17865074469147738,
+    "sd": 0.014540902238883378,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 11.275473145780051,
+    "sd": 0.5997784387593728,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 27841193.025,
+    "sd": 1672610.5525380354,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.3665288263568073,
+    "sd": 0.017715475014090105,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.25668183196015626,
+    "sd": 0.013780774825304674,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 21.61814956977911,
+    "sd": 1.4361772423724268,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 50.545473489685065,
+    "sd": 6.522395298338819,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.5182795461819614,
+    "sd": 0.043285753789955174,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 13.506754221388368,
+    "sd": 0.3377321757006751,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 22258682.15625,
+    "sd": 782621.94140625,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.3140587791440339,
+    "sd": 0.01242509355240117,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.21547126105390624,
+    "sd": 0.009716749575291147,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 15.532017018283664,
+    "sd": 0.8473924791779067,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 32.57460765674037,
+    "sd": 3.0893643531515513,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 0.866254296825154,
+    "sd": 0.06008440967074083,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 14.598862019914652,
+    "sd": 0.2791822571913988,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 19910816.33203125,
+    "sd": 553397.2818737403,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.29656064218852407,
+    "sd": 0.00021611617902145858,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.20169678942734376,
+    "sd": 5.347992956078268e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 13.27501645249411,
+    "sd": 0.5428172437384655,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 33.82599700398188,
+    "sd": 3.103594689708967,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.1566600274609362,
+    "sd": 0.04834486252846237,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 19128194.390625,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.27903264020278584,
+    "sd": 0.00018155356176489492,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.18796913501796875,
+    "sd": 4.960372291247724e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 12.07786593019693,
+    "sd": 0.29919779824837617,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 30.53028972590485,
+    "sd": 12.551904303613277,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5382490974933813,
+    "sd": 0.06697423940825258,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.428571428571429,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 18345572.44921875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.2790143368200006,
+    "sd": 0.00017715483281117165,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.18793961923359376,
+    "sd": 5.92951485104298e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 11.363084883054237,
+    "sd": 0.5495908402511659,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 29.94063632176558,
+    "sd": 6.637302784294356,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 1.5682346939331893,
+    "sd": 0.05605846490933271,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.428571428571429,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 18345572.44921875,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.2615604012242329,
+    "sd": 0.00019115041886419546,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.1742165400769531,
+    "sd": 4.327630508525332e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.111991532911475,
+    "sd": 0.34019821755875757,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 27.831438594488947,
+    "sd": 5.990509380945261,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.3970925678464394,
+    "sd": 0.06696183286096742,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.882352941176471,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 17562950.5078125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.261575920701398,
+    "sd": 0.00018043159119879448,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.17423309852890626,
+    "sd": 4.451922331719648e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 10.894027785512996,
+    "sd": 0.5285443783530523,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 24.959740676664882,
+    "sd": 4.304366245141832,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.669997007132661,
+    "sd": 0.11366164287509507,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.882352941176471,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 17562950.5078125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  },
+  "90|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.261575920701398,
+    "sd": 0.00018043159119879448,
+    "n": 5
+   },
+   "server_seconds_per_request": {
+    "mean": 0.17423309852890626,
+    "sd": 4.451922331719648e-05,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 22.287293142092388,
+    "sd": 3.1330173442821674,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 37.55392389185263,
+    "sd": 5.483134612666899,
+    "n": 5
+   },
+   "throughput": {
+    "mean": 2.903017168835197,
+    "sd": 0.10002375496956364,
+    "n": 5
+   },
+   "mean_rows_per_batch": {
+    "mean": 15.882352941176471,
+    "sd": 0.0,
+    "n": 5
+   },
+   "accepted": {
+    "mean": 484,
+    "sd": 0.0,
+    "n": 5
+   },
+   "retried": {
+    "mean": 28,
+    "sd": 0.0,
+    "n": 5
+   },
+   "bytes_per_request": {
+    "mean": 17562950.5078125,
+    "sd": 0.0,
+    "n": 5
+   },
+   "states": {
+    "ACCEPT_FAST": 484,
+    "ACCEPT_PRECISE": 0,
+    "INCONCLUSIVE": 28
+   }
+  }
+ },
+ "relative_to_P1": {
+  "10|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "10|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.3481247693008471,
+    "sd": 0.015015023132173748,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.2453068998773835,
+    "sd": 0.0073907254764232575,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.2881832888958373,
+    "sd": 0.003886799614957882,
+    "n": 5
+   }
+  },
+  "10|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.2751024743649935,
+    "sd": 0.014392574600248016,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.273899479195266,
+    "sd": 0.012984477408716045,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.2904189109863815,
+    "sd": 0.0055409295943667745,
+    "n": 5
+   }
+  },
+  "10|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.2220889347086483,
+    "sd": 0.022427910020206294,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.3214416187216107,
+    "sd": 0.0265632770882008,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.3051791708619291,
+    "sd": 0.008572565960161253,
+    "n": 5
+   }
+  },
+  "10|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.2257321974088977,
+    "sd": 0.045299499036218153,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.965628387600907,
+    "sd": 0.3449879371851634,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.154601540993072,
+    "sd": 0.48212282405093543,
+    "n": 5
+   }
+  },
+  "10|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.314975000418154,
+    "sd": 0.04182679895782953,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.861820561901292,
+    "sd": 0.491108211682842,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.951628174587369,
+    "sd": 0.5878737449839235,
+    "n": 5
+   }
+  },
+  "10|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.3778436804804,
+    "sd": 0.023191586559737583,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.058860958522537,
+    "sd": 0.4389990181994504,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.4074916275731266,
+    "sd": 0.5394597317025605,
+    "n": 5
+   }
+  },
+  "10|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.0147145846962227,
+    "sd": 0.10985141416599488,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.0632885294350425,
+    "sd": 0.11318291387455509,
+    "n": 5
+   }
+  },
+  "10|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.733690553191597,
+    "sd": 0.04394332190527538,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7549076871617302,
+    "sd": 0.04422149013516752,
+    "n": 5
+   }
+  },
+  "10|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5755605456109032,
+    "sd": 0.01830454506652702,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5848864136872687,
+    "sd": 0.01829903456733747,
+    "n": 5
+   }
+  },
+  "10|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.9506413404852947,
+    "sd": 0.014465319181334379,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.7645684563938497,
+    "sd": 0.013558458996449725,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.0702633770044505,
+    "sd": 0.04423061620339755,
+    "n": 5
+   }
+  },
+  "10|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.9098918298754228,
+    "sd": 0.021869968782297446,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.6858491338218309,
+    "sd": 0.037152870999123934,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.881101561368368,
+    "sd": 0.02793721555497733,
+    "n": 5
+   }
+  },
+  "10|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0286383740180518,
+    "sd": 0.024404269683608676,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.6838518452062619,
+    "sd": 0.04337563695079723,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7966540067500232,
+    "sd": 0.037420704739891675,
+    "n": 5
+   }
+  },
+  "10|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.1925602579766315,
+    "sd": 0.060249014261057,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.2118852750529214,
+    "sd": 0.3629239141128065,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.303708677789947,
+    "sd": 0.4902075497724944,
+    "n": 5
+   }
+  },
+  "10|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.3137594421646919,
+    "sd": 0.045093054671388855,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 4.005937762344085,
+    "sd": 0.39094048578253254,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.966028415242595,
+    "sd": 0.5327764295798341,
+    "n": 5
+   }
+  },
+  "10|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.3775398572216173,
+    "sd": 0.02315371313559584,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.061615696104188,
+    "sd": 0.4446670695431548,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.3464727851330336,
+    "sd": 0.5312376216528605,
+    "n": 5
+   }
+  },
+  "10|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.0157644576365503,
+    "sd": 0.1118697912117564,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.0366020750744287,
+    "sd": 0.11728255361492453,
+    "n": 5
+   }
+  },
+  "10|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.734394819637608,
+    "sd": 0.04538722324800453,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.727771970779553,
+    "sd": 0.04986679790392633,
+    "n": 5
+   }
+  },
+  "10|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5760879960441079,
+    "sd": 0.019432865347042173,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5549161803293023,
+    "sd": 0.021280063751726093,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.5276229720546813,
+    "sd": 0.0041767479753248545,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7415920794103898,
+    "sd": 0.006759549953245314,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.250711968888687,
+    "sd": 0.05235059365746495,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.6229587733587734,
+    "sd": 0.00942574840784143,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7348665785776819,
+    "sd": 0.010381819034822177,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.136440718624817,
+    "sd": 0.03986014745143751,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.6951963369573432,
+    "sd": 0.02708502264882925,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7293029154289705,
+    "sd": 0.022928784097459493,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.9514986932013552,
+    "sd": 0.1134333867019411,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.7387614156649808,
+    "sd": 0.02646524547971477,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7521768061027766,
+    "sd": 0.021607862267212067,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0421993705237758,
+    "sd": 0.07449404129765258,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.7398617900063443,
+    "sd": 0.015595922918272234,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.683839577059597,
+    "sd": 0.06808928638487843,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.9203935276900582,
+    "sd": 0.10796876596249966,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.715980109421768,
+    "sd": 0.020776002056591743,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.3650863607139183,
+    "sd": 0.08515400878859544,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.415228184798479,
+    "sd": 0.1199639904478896,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.6472266754194823,
+    "sd": 0.01420752021612916,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.20593861734807895,
+    "sd": 0.023990175589783242,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.19722443975297216,
+    "sd": 0.025046292945656135,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.6348116121172285,
+    "sd": 0.017168423072494787,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.2956926036839365,
+    "sd": 0.06196993485768562,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.2949985047792649,
+    "sd": 0.056436617767046365,
+    "n": 5
+   }
+  },
+  "10|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.6222831365068727,
+    "sd": 0.0004141385025529339,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.40210228108018464,
+    "sd": 0.027713437318216207,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.4125062686131732,
+    "sd": 0.030552832231250618,
+    "n": 5
+   }
+  },
+  "30|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "30|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4036891700399972,
+    "sd": 0.0004172454335873064,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.13213013957731,
+    "sd": 0.0020269712355511626,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0930184029091943,
+    "sd": 0.00014623062224062295,
+    "n": 5
+   }
+  },
+  "30|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.4033782659251903,
+    "sd": 0.00034729344711180075,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.1560379438011148,
+    "sd": 0.0033339314820224706,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.097603958553765,
+    "sd": 0.003007907141371375,
+    "n": 5
+   }
+  },
+  "30|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4033907366066551,
+    "sd": 0.0006276840674353751,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.2108716885600221,
+    "sd": 0.008784145776421068,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.130673079442729,
+    "sd": 0.009433047730698543,
+    "n": 5
+   }
+  },
+  "30|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.8296633621051228,
+    "sd": 0.38806590043653666,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.8308092072453763,
+    "sd": 0.528143910596613,
+    "n": 5
+   }
+  },
+  "30|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.9034904171539977,
+    "sd": 0.6205476914934437,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.866993221350423,
+    "sd": 0.76173219590424,
+    "n": 5
+   }
+  },
+  "30|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.0954730411658384,
+    "sd": 0.46150044502706805,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.4417403258903843,
+    "sd": 0.5792366032624868,
+    "n": 5
+   }
+  },
+  "30|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.0147145881399773,
+    "sd": 0.10985141389873855,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.063288529280409,
+    "sd": 0.11318291245907224,
+    "n": 5
+   }
+  },
+  "30|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.7336905572510808,
+    "sd": 0.04394332867014718,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.754907688567633,
+    "sd": 0.04422149536671008,
+    "n": 5
+   }
+  },
+  "30|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5755605424442332,
+    "sd": 0.018304539415176516,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.584886409018515,
+    "sd": 0.018299028497451405,
+    "n": 5
+   }
+  },
+  "30|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0766939812270675,
+    "sd": 0.02305840170172292,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.9668402273630101,
+    "sd": 0.03180290532621147,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.9746311064969289,
+    "sd": 0.02580484639868482,
+    "n": 5
+   }
+  },
+  "30|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.3550485337190175,
+    "sd": 0.025604527291363605,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.7073624347182579,
+    "sd": 0.09030525270470989,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.6778749404776487,
+    "sd": 0.052898867241329875,
+    "n": 5
+   }
+  },
+  "30|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.3970261767025463,
+    "sd": 0.013471705634989605,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.8529817841850722,
+    "sd": 0.09208446523182438,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.709173152443979,
+    "sd": 0.10881753864858613,
+    "n": 5
+   }
+  },
+  "30|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.315492383509254,
+    "sd": 0.23480467024842044,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.1744536346805585,
+    "sd": 0.3951854807145423,
+    "n": 5
+   }
+  },
+  "30|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 4.0509693083246665,
+    "sd": 0.5528329214613135,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.8797224045819725,
+    "sd": 0.7023196077988965,
+    "n": 5
+   }
+  },
+  "30|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.1096455201465556,
+    "sd": 0.46977742586755844,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.380085999002681,
+    "sd": 0.5700012262617746,
+    "n": 5
+   }
+  },
+  "30|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.0210812746933815,
+    "sd": 0.11244236991761788,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.036602223192739,
+    "sd": 0.11728257593882388,
+    "n": 5
+   }
+  },
+  "30|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.7382392377379963,
+    "sd": 0.04561521380834265,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7277720704979518,
+    "sd": 0.049866818088087586,
+    "n": 5
+   }
+  },
+  "30|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5791038720661894,
+    "sd": 0.019526905854673857,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5549162526899623,
+    "sd": 0.02128006149758257,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.6553779945495891,
+    "sd": 0.016596377037649542,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.8872914777016752,
+    "sd": 0.011931322196734272,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.1366480583674525,
+    "sd": 0.0779806139955226,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.781543733612109,
+    "sd": 0.01794941664112106,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.8392774641316987,
+    "sd": 0.011912693481744093,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.928644733367686,
+    "sd": 0.05021135876795995,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.7325349601147028,
+    "sd": 0.034848712625474024,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.8262099254370359,
+    "sd": 0.019244837546980982,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.07470368278159,
+    "sd": 0.08726236579721244,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.6596890442205213,
+    "sd": 0.026417260072644985,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7740558761317965,
+    "sd": 0.017824451811176898,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.1695784390196189,
+    "sd": 0.1779653762225946,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.6222807611517925,
+    "sd": 0.022482649743304692,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7066778368729593,
+    "sd": 0.052941798037700785,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.027605009193356,
+    "sd": 0.16602642826766417,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.5849364391515116,
+    "sd": 0.014184601184494985,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.3720115834499424,
+    "sd": 0.10268634777740354,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.4861391046506239,
+    "sd": 0.19743215421591856,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.547443381445969,
+    "sd": 0.017331528649073745,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.1707017113210856,
+    "sd": 0.023526615084412117,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.1917009427165227,
+    "sd": 0.025593502900988902,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.5225585074380241,
+    "sd": 0.014027557138556884,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.152950136002227,
+    "sd": 0.012544625253444689,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.14762972713084935,
+    "sd": 0.019905132922662522,
+    "n": 5
+   }
+  },
+  "30|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.510001741787342,
+    "sd": 0.017061910005803673,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.25351740333432765,
+    "sd": 0.02205704952153697,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.26233524797284485,
+    "sd": 0.03150802222346911,
+    "n": 5
+   }
+  },
+  "90|P1|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P1|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0,
+    "sd": 0.0,
+    "n": 5
+   }
+  },
+  "90|P2|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4033782659251903,
+    "sd": 0.00034729344711180075,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.0710906612356335,
+    "sd": 0.002101710054513031,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.039026051957367,
+    "sd": 0.0016573360103034334,
+    "n": 5
+   }
+  },
+  "90|P2|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.153741707786761,
+    "sd": 0.007629921849389842,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0899192105310738,
+    "sd": 0.005665316539226276,
+    "n": 5
+   }
+  },
+  "90|P2|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.2139538080136165,
+    "sd": 0.008836422104123633,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.1316585847659801,
+    "sd": 0.007755859520181488,
+    "n": 5
+   }
+  },
+  "90|P2|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.8296634032581434,
+    "sd": 0.3880659177079814,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.8308092382955097,
+    "sd": 0.5281439382003039,
+    "n": 5
+   }
+  },
+  "90|P2|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.9034904189150983,
+    "sd": 0.620547692156678,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.866993220624403,
+    "sd": 0.7617321917765955,
+    "n": 5
+   }
+  },
+  "90|P2|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.0954730256356124,
+    "sd": 0.4615004426441993,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.4417403084425504,
+    "sd": 0.5792366166133864,
+    "n": 5
+   }
+  },
+  "90|P2|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.014714586796793,
+    "sd": 0.10985141436905725,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.063288529049008,
+    "sd": 0.11318291371588629,
+    "n": 5
+   }
+  },
+  "90|P2|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.733690558026963,
+    "sd": 0.04394332425291015,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7549076901209428,
+    "sd": 0.04422149110450393,
+    "n": 5
+   }
+  },
+  "90|P2|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4033664847978582,
+    "sd": 0.0006118706727218658,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5755605483774802,
+    "sd": 0.018304541582784092,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5848864149122834,
+    "sd": 0.018299032268904405,
+    "n": 5
+   }
+  },
+  "90|P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 1.3761220736404196,
+    "sd": 0.025231564465002274,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.125327239719333,
+    "sd": 0.18199957081001916,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.8451296533924275,
+    "sd": 0.034984145679744,
+    "n": 5
+   }
+  },
+  "90|P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.060517968511891,
+    "sd": 0.04172075558571251,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.856265756825368,
+    "sd": 0.0435426567777248,
+    "n": 5
+   }
+  },
+  "90|P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.9599796335280202,
+    "sd": 0.03967943121112333,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7962430502368618,
+    "sd": 0.03616994124351011,
+    "n": 5
+   }
+  },
+  "90|P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.3781058431909057,
+    "sd": 0.2368947976202308,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.1753457074894706,
+    "sd": 0.39447569801189825,
+    "n": 5
+   }
+  },
+  "90|P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 4.112235955361715,
+    "sd": 0.5525966740384994,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 4.879722726989263,
+    "sd": 0.7023194796791902,
+    "n": 5
+   }
+  },
+  "90|P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 3.143774061593808,
+    "sd": 0.4779833010458449,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 3.3800860022506605,
+    "sd": 0.5700012102133823,
+    "n": 5
+   }
+  },
+  "90|P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 2.037031270382568,
+    "sd": 0.11416005951520428,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 2.036602204670325,
+    "sd": 0.11728257806263978,
+    "n": 5
+   }
+  },
+  "90|P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.7497721579959065,
+    "sd": 0.046299088220838905,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.7277720559366199,
+    "sd": 0.04986681206536232,
+    "n": 5
+   }
+  },
+  "90|P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 1.4030574034771626,
+    "sd": 0.00031528553112440184,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 1.5881512644775877,
+    "sd": 0.01980904448696617,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5549162446511344,
+    "sd": 0.021280060794276964,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|0.1": {
+   "work_seconds_per_request": {
+    "mean": 0.798544314343725,
+    "sd": 0.0372138415533465,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.9749442875936936,
+    "sd": 0.014056661706500394,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.0089186339564704,
+    "sd": 0.021041507028607267,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|0.3": {
+   "work_seconds_per_request": {
+    "mean": 0.6534610165720053,
+    "sd": 0.03144156692009883,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.952876240330592,
+    "sd": 0.029394158564838752,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.2833301316322863,
+    "sd": 0.15906263169684387,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|0.5": {
+   "work_seconds_per_request": {
+    "mean": 0.5599211260654896,
+    "sd": 0.02218588080142022,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.9026530996987339,
+    "sd": 0.02116110131669783,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.1969971873492893,
+    "sd": 0.11714539210390727,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|0.7": {
+   "work_seconds_per_request": {
+    "mean": 0.528723539710937,
+    "sd": 0.0003251868148442873,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.8859051314010594,
+    "sd": 0.025918147992678615,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.5423417328536042,
+    "sd": 0.20827811898285906,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|0.9": {
+   "work_seconds_per_request": {
+    "mean": 0.4974737188476006,
+    "sd": 0.0002612781198972534,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.7891944646503796,
+    "sd": 0.03879489816242821,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 1.4207681228653672,
+    "sd": 0.5351789466104426,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|1.1": {
+   "work_seconds_per_request": {
+    "mean": 0.4974410943856789,
+    "sd": 0.0002699793472924546,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.4163679655537247,
+    "sd": 0.11576118335769685,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.681958805129252,
+    "sd": 0.2656421498249499,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|1.5": {
+   "work_seconds_per_request": {
+    "mean": 0.466323310960819,
+    "sd": 0.0002837035562260335,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.17243206596659055,
+    "sd": 0.023241118191211965,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.26498336724085636,
+    "sd": 0.06510788745852422,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|2.0": {
+   "work_seconds_per_request": {
+    "mean": 0.46635097809151727,
+    "sd": 0.0002563932924680133,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.13382377087010405,
+    "sd": 0.006626932954221248,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.16862668394525715,
+    "sd": 0.034199892175407975,
+    "n": 5
+   }
+  },
+  "90|ORACLE_P3|3.0": {
+   "work_seconds_per_request": {
+    "mean": 0.46635097809151727,
+    "sd": 0.0002563932924680133,
+    "n": 5
+   },
+   "latency_mean": {
+    "mean": 0.21433336183536958,
+    "sd": 0.023362337809959513,
+    "n": 5
+   },
+   "latency_p95": {
+    "mean": 0.1950745533749897,
+    "sd": 0.02242417423321884,
+    "n": 5
+   }
+  }
+ },
+ "expectations": {
+  "E1_W90_P3_over_P1_ge_1_all_rho": true,
+  "E2_W30_advantage_rhos": [],
+  "E2_expected_at_most_rho_0.1": true,
+  "E3_low_load_p95_increase_rhos": {
+   "30": {
+    "P1": [
+     0.1,
+     0.3,
+     0.5
+    ],
+    "P2": [
+     0.1,
+     0.3,
+     0.5
+    ],
+    "P3": [
+     0.1,
+     0.3,
+     0.5
+    ]
+   },
+   "90": {
+    "P1": [
+     0.1,
+     0.3,
+     0.5
+    ],
+    "P2": [
+     0.1,
+     0.3,
+     0.5
+    ],
+    "P3": [
+     0.1,
+     0.3,
+     0.5
+    ]
+   }
+  },
+  "E4_above_saturation_matches_W10": 64,
+  "E4_cells": 72,
+  "E5_validation_pass": true,
+  "P3_work_advantage_rhos_by_W": {
+   "10": [
+    0.1,
+    0.3
+   ],
+   "30": [],
+   "90": []
+  },
+  "falsified": false
+ },
+ "e4_detail": [
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5714195837161242,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 46.99026829812627,
+   "W10_mean": 47.29263861051696,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.7276040656154361,
+   "W10_mean": 1.7027210854655654,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 106.10442263669113,
+   "W10_mean": 106.10442263669113,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.7517318454051263,
+   "W10_mean": 1.7517318454051263,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 148.90883233078256,
+   "W10_mean": 148.90883233078256,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.7594055632289176,
+   "W10_mean": 1.7594055632289176,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 191.9748295192941,
+   "W10_mean": 191.9748295192941,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.767149408625531,
+   "W10_mean": 1.767149408625531,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 155.6933017570601,
+   "W10_mean": 155.69330296321598,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.2488513490642073,
+   "W10_mean": 1.2488513452080674,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 217.87480544662805,
+   "W10_mean": 217.87480544858383,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.2545258554952536,
+   "W10_mean": 1.2545258554236223,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 261.007592075789,
+   "W10_mean": 261.0075919028424,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.2584582433685885,
+   "W10_mean": 1.2584582438776455,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 304.1716015578582,
+   "W10_mean": 304.17160242640966,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.2624163223082312,
+   "W10_mean": 1.2624163195359546,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 152.8943323696982,
+   "W10_mean": 152.89432489648644,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.1881460940818747,
+   "W10_mean": 1.245974909206499,
+   "match": false
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 214.9980099032912,
+   "W10_mean": 214.9979943917412,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.1932813956174233,
+   "W10_mean": 1.251623161930142,
+   "match": false
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 256.93118725120485,
+   "W10_mean": 256.93117255912557,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.1968387380099554,
+   "W10_mean": 1.2555372659038564,
+   "match": false
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 298.4063282894245,
+   "W10_mean": 298.40631438608233,
+   "match": true
+  },
+  {
+   "W": 30,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.2004181848764603,
+   "W10_mean": 1.2594768834678516,
+   "match": false
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5714195837161242,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 46.99026829812627,
+   "W10_mean": 47.29263861051696,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.7276040656154361,
+   "W10_mean": 1.7027210854655654,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 106.10442263669113,
+   "W10_mean": 106.10442263669113,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.7517318454051263,
+   "W10_mean": 1.7517318454051263,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 148.90883233078256,
+   "W10_mean": 148.90883233078256,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.7594055632289176,
+   "W10_mean": 1.7594055632289176,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.5608992443552779,
+   "W10_mean": 0.5608992443552779,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 191.9748295192941,
+   "W10_mean": 191.9748295192941,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P1",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.767149408625531,
+   "W10_mean": 1.767149408625531,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 155.69330076762301,
+   "W10_mean": 155.69330296321598,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.2488513521318616,
+   "W10_mean": 1.2488513452080674,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 217.87480540741936,
+   "W10_mean": 217.87480544858383,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.2545258556027628,
+   "W10_mean": 1.2545258554236223,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 261.0075923367456,
+   "W10_mean": 261.0075919028424,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.258458242517776,
+   "W10_mean": 1.2584582438776455,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7871471498419851,
+   "W10_mean": 0.7871471498419851,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 304.17160267246504,
+   "W10_mean": 304.17160242640966,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P2",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.2624163187481268,
+   "W10_mean": 1.2624163195359546,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "latency_p95",
+   "W_mean": 152.89433267824535,
+   "W10_mean": 152.89432489648644,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.1,
+   "metric": "throughput",
+   "W_mean": 1.0429312647807343,
+   "W10_mean": 1.245974909206499,
+   "match": false
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "latency_p95",
+   "W_mean": 214.99800791352052,
+   "W10_mean": 214.9979943917412,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 1.5,
+   "metric": "throughput",
+   "W_mean": 1.0468864652207737,
+   "W10_mean": 1.251623161930142,
+   "match": false
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "latency_p95",
+   "W_mean": 256.93118513319104,
+   "W10_mean": 256.93117255912557,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 2.0,
+   "metric": "throughput",
+   "W_mean": 1.0496237857589255,
+   "W10_mean": 1.2555372659038564,
+   "match": false
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "work_seconds_per_request",
+   "W_mean": 0.7869738178718763,
+   "W10_mean": 0.7869738178718763,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "latency_p95",
+   "W_mean": 298.4063267479925,
+   "W10_mean": 298.40631438608233,
+   "match": true
+  },
+  {
+   "W": 90,
+   "policy": "P3",
+   "rho": 3.0,
+   "metric": "throughput",
+   "W_mean": 1.0523760190541687,
+   "W10_mean": 1.2594768834678516,
+   "match": false
+  }
+ ],
+ "validation": {
+  "W": 30.0,
+  "criterion": "mean/p95 latency within 10%, throughput within 5%",
+  "replicates": 200,
+  "results": [
+   {
+    "observed_live_mean_of_reps": {
+     "latency_mean": 24.619360117007208,
+     "latency_p95": 38.771437868994894,
+     "throughput": 0.46616919483258673
+    },
+    "pass": true,
+    "policy": "P1",
+    "predicted": {
+     "latency_mean": 24.593971483478473,
+     "latency_p95": 38.735898614868574,
+     "throughput": 0.46621943080159867
+    },
+    "predicted_p5_p95": {
+     "latency_mean": [
+      24.579609075554128,
+      24.608785867385688
+     ],
+     "latency_p95": [
+      38.702663608226516,
+      38.784352199971266
+     ],
+     "throughput": [
+      0.46613623125532533,
+      0.4662822251108531
+     ]
+    },
+    "relative_error": {
+     "latency_mean": -0.0010312466858631369,
+     "latency_p95": -0.0009166349271441474,
+     "throughput": 0.00010776338198403876
+    }
+   },
+   {
+    "observed_live_mean_of_reps": {
+     "latency_mean": 41.581113806767576,
+     "latency_p95": 65.2365231153039,
+     "throughput": 0.4603111421310622
+    },
+    "pass": true,
+    "policy": "P3",
+    "predicted": {
+     "latency_mean": 41.61668236664033,
+     "latency_p95": 65.32952382219992,
+     "throughput": 0.4601590785395787
+    },
+    "predicted_p5_p95": {
+     "latency_mean": [
+      41.59088693610595,
+      41.63930851126991
+     ],
+     "latency_p95": [
+      65.26199009368466,
+      65.39962288370626
+     ],
+     "throughput": [
+      0.46004668067426124,
+      0.46027873695484606
+     ]
+    },
+    "relative_error": {
+     "latency_mean": 0.0008554018066482995,
+     "latency_p95": 0.0014255926351507792,
+     "throughput": -0.0003303495778518708
+    }
+   }
+  ],
+  "rho": 0.3
+ },
+ "live": {
+  "W": 30.0,
+  "rho": 0.3,
+  "lambda": 0.5351714159117777,
+  "runs": [
+   {
+    "policy": "P1",
+    "rep": 1,
+    "states": {
+     "ACCEPT_PRECISE": 67,
+     "INCONCLUSIVE": 61
+    },
+    "latency_mean": 24.619360117007208,
+    "latency_p95": 38.771437868994894,
+    "throughput": 0.46616919483258673,
+    "work_seconds_per_request": 0.6324744820994965,
+    "server_seconds_per_request": 0.49600231967187497,
+    "mean_rows_per_batch": 14.222222222222221
+   },
+   {
+    "policy": "P3",
+    "rep": 1,
+    "states": {
+     "ACCEPT_FAST": 2,
+     "ACCEPT_PRECISE": 65,
+     "INCONCLUSIVE": 61
+    },
+    "latency_mean": 41.581113806767576,
+    "latency_p95": 65.2365231153039,
+    "throughput": 0.4603111421310622,
+    "work_seconds_per_request": 0.8130255538562778,
+    "server_seconds_per_request": 0.605267756140625,
+    "mean_rows_per_batch": 14.941176470588236
+   }
+  ]
+ },
+ "evidence": "COST-SIM (trace-driven DES on Stage 4 measured warm batches), validated by COST (live)"
+}

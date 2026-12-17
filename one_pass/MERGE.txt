@@ -1,0 +1,65 @@
+Adding the one-pass experiments to the existing repository
+
+The ZIP contains one new directory named one_pass. The repository root is the
+directory that already contains SelectiveHE/, analysis/ and the original LICENSE.
+Do not unpack this archive inside SelectiveHE/. No existing application files
+need to be replaced or renamed.
+
+1. Start from a clean branch based on your current code. From the repository
+   root, inspect the status and confirm there is no existing one_pass directory.
+
+     git status --short
+     git switch -c review/one-pass
+     test ! -e one_pass
+
+   If one_pass is already present, extract into a separate working directory
+   and compare the two directories before merging.
+
+2. Extract the ZIP into the repository root. In a shell with unzip, set ARCHIVE
+   to the absolute path of the downloaded ZIP and run the following.
+
+     unzip -n "$ARCHIVE"
+     python3 -B one_pass/tools/check.py
+     git status --short --untracked-files=all
+
+   The source manifest applies only to this overlay. The top-level v1.0.0 files,
+   the original 249-file freeze, the two historical retry script versions and
+   the original release metadata must remain as archived.
+
+3. For numerical checks, follow README.md to install the Python dependencies.
+   Run the next command with a C++20 compiler. The synthetic check needs no
+   original data, trained networks, HE installation or SSH connection.
+
+     python3 -B one_pass/tools/check.py --synthetic
+
+   Optional validation against the existing checkout uses the original starter
+   ZIP. Set STARTER to its absolute path. If you have the two digit archives
+   instead, see paper3_pilot/README.txt for the alternative arguments.
+
+     python3 -B one_pass/paper3_pilot/prepare_inputs.py --release-root . --starter "$STARTER" --out one_pass/work/inputs
+     export SELECTIVE_STARTER="$PWD/one_pass/work/inputs/training_only.zip"
+     export SELECTIVE_RELEASE="$PWD/one_pass/work/inputs/reference_only.zip"
+     python3 -B one_pass/paper3_pilot/src/check_inputs.py
+
+   The adapter creates new local files and refuses to replace existing ones.
+   It verifies the original manifest digest and the selected 30 JSON entries.
+   It does not perform a full audit of the original 249 files. No Stage 5
+   execution, official test evaluation or server run is required for the merge.
+
+4. Stage the new directory and inspect every path before committing.
+
+     git add -- one_pass
+     git diff --cached --check
+     git diff --cached --stat
+     git diff --cached --name-status
+
+   Expect additions only under one_pass/. Check that the aggregate CSV files,
+   plans and licence notices are present. Keep generated files and all private
+   evidence outside version control. If a parent ignore rule hides a file,
+   compare the staged paths with one_pass/MANIFEST.sha256 before proceeding.
+
+5. Review the claims and numerical checks before choosing a new release tag.
+   Prepare citation metadata and checksums for that release. Do not reuse the
+   previous version number. The combined v2.0.0 release, which contains both
+   studies, carries the DOI 10.5281/zenodo.25035443. Keep the previous tag and
+   its files unchanged.

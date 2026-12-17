@@ -1,0 +1,46 @@
+\begin{tikzpicture}[
+  font=\footnotesize,
+  box/.style={draw, rounded corners=2pt, align=center, inner sep=3pt, minimum height=0.9cm, fill=white},
+  own/.style={box, fill=black!6},
+  gate/.style={draw, diamond, aspect=2.2, align=center, inner sep=1pt, fill=white},
+  ok/.style={box, fill=black!14},
+  bad/.style={box, dashed},
+  arr/.style={-{Stealth[length=4pt]}, thick},
+  lab/.style={font=\scriptsize, inner sep=1.5pt}
+]
+\node[font=\footnotesize\bfseries, anchor=west] at (-1.4,5.5) {A. Offline, model owner};
+\node[own, minimum width=3.3cm] (ref) at (0.25,4.5) {Frozen reference $f$};
+\node[own, minimum width=3.3cm] (prof) at (0.25,3.2) {Fast ($k{=}2$) and precise\\($k{=}6$) polynomial profiles $p_k$};
+\node[own, minimum width=3.3cm] (ver) at (0.25,1.9) {Verifier: exact rational\\bounds on $f-p_k$ per region};
+\node[own, minimum width=3.3cm] (comp) at (0.25,0.6) {Compiler: byte and\\proof-call budget};
+\draw[arr] (ref) -- (prof);
+\draw[arr] (prof) -- (ver);
+\draw[arr] (ver) -- (comp);
+
+\node[ok, minimum width=11.2cm] (art) at (8.0,-1.5) {Public artifact (downloaded once by the client): global bounds, routing tree on input coordinates, sparse pair overrides};
+\draw[arr] (comp.south) |- node[lab, pos=0.25, left]{owner recheck} (art.west);
+
+\node[font=\footnotesize\bfseries, anchor=west] at (3.4,5.5) {B. Online, per request};
+\node[box] (enc) at (4.9,4.5) {Client encrypts $x$\\and sends it};
+\node[box] (srv1) at (8.1,4.5) {Server runs the\\fast profile};
+\node[box] (dec1) at (11.5,4.5) {Client decrypts, finds\\the region $R\ni x$};
+\draw[arr] (enc) -- (srv1);
+\draw[arr] (srv1) -- (dec1);
+
+\node[gate] (g1) at (11.5,2.5) {fast\\gate};
+\draw[arr] (dec1) -- (g1);
+\node[ok] (af) at (8.1,2.5) {ACCEPT\_FAST\\return class $c$};
+\draw[arr] (g1) -- node[lab, above]{pass} (af);
+
+\node[box] (srv2) at (11.5,0.55) {Retry: precise profile\\(one bit visible\\to the server)};
+\draw[arr] (g1) -- node[lab, right]{fail} (srv2);
+\node[gate] (g2) at (8.1,0.55) {precise\\gate};
+\draw[arr] (srv2) -- (g2);
+\node[ok] (ap) at (4.9,0.55) {ACCEPT\_PRECISE\\return class $c$};
+\draw[arr] (g2) -- node[lab, above]{pass} (ap);
+\node[bad] (inc) at (4.9,2.5) {INCONCLUSIVE\\no label returned};
+\draw[arr, dashed] (g2.north west) -- node[lab, left, pos=0.5]{fail} (inc.south east);
+
+\draw[arr] (13.4,-1.0) -- node[lab, right, pos=0.5, align=left]{bounds\\$b_{cj}$} (13.4,2.5) -- (g1.east);
+\node[lab, align=left, anchor=north west] at (3.4,-2.1) {Also terminal: UNSUPPORTED (input outside the verified domain) and EXECUTION\_FAILURE.};
+\end{tikzpicture}

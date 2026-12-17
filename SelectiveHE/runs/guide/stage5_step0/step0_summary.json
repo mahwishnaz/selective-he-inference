@@ -1,0 +1,95 @@
+{
+ "scope": "Stage 5 Step 0: PenDigits pilot (seed 7), validation rows only, Stage 4 warm harness; official test not opened",
+ "service": {
+  "precise_b1": {
+   "mean": 7.562170243996661,
+   "sd": 0.01100114079833367,
+   "n": 16,
+   "server_mean": 6.908886475125,
+   "bytes_in": 92305776,
+   "bytes_out": 31479330,
+   "max_obs_error": 6.314634334909381e-09,
+   "eta_exceedances": 0
+  },
+  "fast_b1": {
+   "mean": 2.23638846387621,
+   "sd": 0.00564330306424635,
+   "n": 16,
+   "server_mean": 1.802387014,
+   "bytes_in": 58743664,
+   "bytes_out": 20988650,
+   "max_obs_error": 1.0208702929205753e-07,
+   "eta_exceedances": 0
+  },
+  "precise_b16": {
+   "mean": 7.5512044755450916,
+   "sd": 0.014818920868266649,
+   "n": 16,
+   "server_mean": 6.8986357083125,
+   "bytes_in": 92305776,
+   "bytes_out": 31479330,
+   "max_obs_error": 3.1279309873948763e-08,
+   "eta_exceedances": 0
+  },
+  "fast_b16": {
+   "mean": 2.2411765909928363,
+   "sd": 0.004944953517750212,
+   "n": 16,
+   "server_mean": 1.7986195748125,
+   "bytes_in": 58743664,
+   "bytes_out": 20988650,
+   "max_obs_error": 1.9476966901726066e-07,
+   "eta_exceedances": 0
+  }
+ },
+ "outcomes_per_rep": {
+  "1": {
+   "fast": {
+    "accepted": 0,
+    "agrees": 111,
+    "rows": 128
+   },
+   "precise": {
+    "accepted": 26,
+    "agrees": 128,
+    "rows": 128
+   }
+  },
+  "2": {
+   "fast": {
+    "accepted": 0,
+    "agrees": 111,
+    "rows": 128
+   },
+   "precise": {
+    "accepted": 26,
+    "agrees": 128,
+    "rows": 128
+   }
+  }
+ },
+ "setup_seconds": {
+  "(1, 1)": {
+   "fast": 0.142886596,
+   "precise": 0.18700046
+  },
+  "(16, 1)": {
+   "fast": 0.141602948,
+   "precise": 0.17278323899999998
+  },
+  "(16, 2)": {
+   "fast": 0.14231238499999999,
+   "precise": 0.187583948
+  }
+ },
+ "wall_seconds": {
+  "b16_rep1": 89,
+  "b1_rep1": 167,
+  "b16_rep2": 89
+ },
+ "model_break_even": {
+  "pooled": 0.29679723258070756,
+  "whole_batch_b16": 0.926891160526144,
+  "note": "MODEL, R ~ microseconds neglected; calibration fact only"
+ }
+}

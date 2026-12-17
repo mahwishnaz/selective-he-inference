@@ -1,0 +1,25 @@
+\begin{table}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Headline claims, the stage that supports each, where the evidence is shown and its evidence tier. CNN results are ideal polynomial evaluation only.}
+\label{tab-claims}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.36\columnwidth}>{\raggedright\arraybackslash}p{0.08\columnwidth}>{\raggedright\arraybackslash}p{0.26\columnwidth}>{\raggedright\arraybackslash}p{0.16\columnwidth}@{}}
+\toprule
+Claim & Stage & Evidence & Tier \\
+\midrule
+Lemma~1: conditional soundness (premises: verified bounds, $\eta$ holds, honest execution) & -- & Section~\ref{sec:rule}, \ref{tab-evidence-approximation}, \ref{tab-evidence-execution} & VA, CA \\
+Observed: 0 accepted disagreements in 4{,}622 accepting gate evaluations (18 fast) & 5 & \ref{tab-stage5-coverage} & HE \\
+Fast network agrees on most inputs; the table certifies few & 1, 5 & \ref{tab-stage1-counts}, \ref{tab-stage5-coverage} & VA; HE \\
+No compiler method beats the root table on the MLPs (a comparison at a floor) & 3, 3b, 5 & \ref{tab-stage3-coverage}, \ref{tab-stage5-methods}, Suppl.\ S1 & VA \\
+On the synthetic control trees help, and the global directional pair beats the bundle & 3b & Section~\ref{sec:stage3} & VA (simulated scores) \\
+A retry costs a full precise batch; break-even pass rates & 2, 4 & \ref{tab-stage2-cost}, Fig.~\ref{fig:breakeven} & COST + model \\
+With a verifiable gate, selection does not save work & 4, 4b, 5 & \ref{tab-stage4-policies}, \ref{tab-stage4b-wait}, \ref{tab-stage5-cost}, Suppl.\ S1, Figs.~\ref{fig:work}, \ref{fig:latency} & COST; COST-SIM \\
+An oracle gate would save work & 4, 5 & \ref{tab-stage4-policies}, \ref{tab-stage5-cost} & COST-SIM (not verifiable) \\
+Observed CKKS error stays within the allowance $\eta$ & 2, 4, 5 & \ref{tab-evidence-execution}, \ref{tab-stage5-expectations} & HE (observed) \\
+Principal-direction and anchor regions do not help & 6 & \ref{tab-stage6-probe} & VA, exploratory \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\columnwidth}\footnotesize Stages: 1 coverage diagnosis, 2 retry cost, 3/3b compiler, 4/4b service, 5 frozen test evaluation, 6 exploratory region probe. VA (VERIFIED\_APPROXIMATION): proved approximation bounds; CA (CONDITIONAL\_AGREEMENT): agreement conditional on the execution allowance; HE (EMPIRICAL\_HE): observed OpenFHE execution; COST: measured; COST-SIM: simulation on measured costs.\end{minipage}
+\end{table}

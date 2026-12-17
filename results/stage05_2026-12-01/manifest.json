@@ -1,0 +1,21 @@
+{
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_gib": 125.0,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "python": "3.12.14",
+ "code": "SelectiveHE 0.1.0 (manifest-clean, 332 files) + work/analysis/stage5_run.py, stage5_summary.py, stage4_*.py (frozen in SHA256SUMS.freeze)",
+ "stage5_run_sha256": "76560bc4dff6b71043b60c21ebe8e015152131cc1b71fb4a0d534c141d89e94f",
+ "stage5_summary_sha256": "9102982448f24aa633f74b9ec2427a05a27c6e2fad72c349e46f1a1bdc7b2eb7",
+ "stage4_server_sha256": "44dab1405e1239aa47378c3fca95f141b643740dd2b0fb9e2887f6257e309e32",
+ "git_commit": "none (work/ is not a git repository)",
+ "config": "seeds 7,8,9; pilot configs (training.seed only); pilot budgets; b=16 W=30 s primary, W=10 s secondary, b=1; rho in {0.1,0.3,0.5,0.7,0.9,1.1,1.5,2.0,3.0}; sim seeds 1-5; live seed 7, rho=0.5, W=30 s, 128 requests",
+ "split": "official UCI test role (writer-separated), all rows; opened only after FREEZE.json (2026-12-01T14:33:51+09:00) was written and verified; dev role for compile and threshold",
+ "freeze_reverified_after_run": "249/249 files match SHA256SUMS.freeze",
+ "run_window": "2026-12-01T14:33:19+09:00 to 2026-12-01T20:36:15+09:00, tmux she_stage5, no other project job",
+ "timing": "single-threaded OpenFHE 1.5.1, one host, no network",
+ "cnn": "ideal polynomial evaluation only, no HE execution",
+ "regression": "121 tests OK (1 skipped); verify_manifest clean",
+ "date": "2026-12-01"
+}

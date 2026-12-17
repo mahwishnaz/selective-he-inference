@@ -1,0 +1,7 @@
+dataset,seed,val_n,legacy2,legacy6,old_fast_agrees,bank,rescue_by_precise,sparse16,bank_and_old_fast,he_n,he_bank,he_sparse16,he_sparse_wrong
+optdigits,7,580,6,300,554,567,0,562,545,128,126,126,0
+optdigits,8,580,6,325,565,567,0,563,557,128,126,126,0
+optdigits,9,580,1,263,567,567,0,563,556,128,125,125,0
+pendigits,7,1132,0,259,976,1087,0,1067,949,128,124,122,0
+pendigits,8,1132,0,172,1064,1057,0,1027,1010,128,117,110,0
+pendigits,9,1132,0,277,1036,1063,1,1026,975,128,124,117,0

@@ -1,0 +1,24 @@
+\begin{table*}[!htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Lookahead with a reserve that covers one full two-step expansion (Stage 3b), Arm A. Proof calls used by the lookahead-on compile (main/lookahead), lookahead calls refused for budget, installed actions (on/off), validation inputs accepted (on/off, root in parentheses) and stop reasons (on/off). Ranges over three byte budgets.}
+\label{tab-stage3b-lookahead}
+\begin{tabular}{@{}llcccccccccc@{}}
+\toprule
+ & & \multicolumn{5}{c}{OptDigits} & \multicolumn{5}{c}{PenDigits} \\
+\cmidrule(lr){3-7}\cmidrule(lr){8-12}
+Region & Method & Calls & Refused & Act. & Val. & Stop & Calls & Refused & Act. & Val. & Stop \\
+\midrule
+Pilot & Adaptive dense & 9/38 & 0 & 0/0 & 2/2 (2) & N/N & 9/40 & 0 & 0/0 & 0/0 (0) & N/N \\
+Pilot & Sparse single-pair & 9/38 & 0 & 0/0 & 2/2 (2) & N/N & 9/40 & 0 & 0/0 & 0/0 (0) & N/N \\
+Pilot & Sparse bundle (prop.) & 9/38 & 0 & 0/0 & 2/2 (2) & N/N & 9/40 & 0 & 0/0 & 0/0 (0) & N/N \\
+\midrule
+Deep & Adaptive dense & 33/530 & 0 & 0/0 & 2/2 (2) & N/N & 33/544 & 0 & 0/0 & 0/0 (0) & N/N \\
+Deep & Sparse single-pair & 33/530 & 0 & 0/0 & 2/2 (2) & N/N & 33/544 & 0 & 0/0 & 0/0 (0) & N/N \\
+Deep & Sparse bundle (prop.) & 33/530 & 0 & 0/0 & 2/2 (2) & N/N & 33/544 & 0 & 0/0 & 0/0 (0) & N/N \\
+\bottomrule
+\end{tabular}
+\par\smallskip\begin{minipage}{\textwidth}\footnotesize Pilot: depth 4, 4 features, 129 proof calls; deep: depth 10, 16 features, 1{,}153 calls; lookahead fraction 9/10 in both (declared before running so that the reserve covers the $4f^2$ upper bound on lookahead proofs and the main pool covers the $1+2f$ root level). Bytes 8{,}192, 32{,}768, 131{,}072. Complete expansions: 36 of 36; lookahead-on and -off artifacts identical in 36 of 36 cells. Stop: N no action with positive development gain. Construction on 64 development rows, reporting on the frozen validation subset of 128. Evidence: VERIFIED\_APPROXIMATION, ideal polynomial scores; no HE execution.\end{minipage}
+\end{table*}

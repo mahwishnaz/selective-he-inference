@@ -1,0 +1,10 @@
+method,n_attempted,n_accepted,coverage_all,accepted_wrong_reference,accepted_reference_disagreement_rate,accepted_ground_truth_accuracy,execution_eta_exceedances,public_bytes,tree_nodes
+global_uniform,128,0,0.0,0,,,0,1493,1
+global_coordinate,128,0,0.0,0,,,0,1659,1
+global_pair_abs,128,1,0.0078125,0,0.0,1.0,0,2563,1
+global_pair_interval,128,1,0.0078125,0,0.0,1.0,0,3526,1
+uniform,128,1,0.0078125,0,0.0,1.0,0,22062,31
+width,128,1,0.0078125,0,0.0,1.0,0,22062,31
+dense_greedy,128,1,0.0078125,0,0.0,1.0,0,2563,1
+sparse_single,128,1,0.0078125,0,0.0,1.0,0,2563,1
+sparse_bundle,128,1,0.0078125,0,0.0,1.0,0,2563,1

@@ -1,0 +1,16 @@
+{
+ "host": "<HOST>",
+ "nproc": 24,
+ "cpu": "AMD Ryzen 9 7900 12-Core Processor",
+ "ram_gib": 125.0,
+ "os": "Linux-5.15.0-139-generic-x86_64-with-glibc2.31",
+ "python": "3.12.14",
+ "code": "SelectiveHE 0.1.0 (manifest-clean, 332 files) + work/analysis/stage4_*.py (options added, defaults = Stage 4) + stage4b_summary.py + evidence_audit.py",
+ "stage4_server_sha256": "44dab1405e1239aa47378c3fca95f141b643740dd2b0fb9e2887f6257e309e32",
+ "git_commit": "none (work/ is not a git repository)",
+ "config": "Stage 4 measured pool runs/guide/stage4/measure; W in {30, 90} s (Stage 4: 10 s); live W=30 s, rho=0.3",
+ "split": "val 128 rows (frozen pilot subset) and dev rows (evidence audit); official test untouched",
+ "timing": "live runs single-threaded OpenFHE on one host; no other project job during live runs; no network",
+ "stage05": "stage05_preregistration.md is a declaration only; nothing run",
+ "date": "2026-12-01"
+}

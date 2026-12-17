@@ -1,0 +1,20 @@
+{
+ "artifact_id": "0346ae851c60a490865caea3bc2da5ec50cb3162e779bceb5212beac18ec394b",
+ "cache_id": "04e92cddc743d403e189265a0adbf85b61a7310fae3da56d76298b636e52fdb7",
+ "counts": {
+  "agree": 32,
+  "n": 32,
+  "pointwise": 28,
+  "pointwise_but_disagree": 0,
+  "pointwise_signed": 32,
+  "public": 0,
+  "public_but_not_pointwise": 0
+ },
+ "eta": "1/65536",
+ "evidence": "exact reproduction (Fraction arithmetic) on ideal polynomial scores",
+ "method": "sparse_bundle",
+ "model_id": "b7f89ffe1ef68a14d74a689c2a2fb820233d7fdcdb92c9e15928861a59868309",
+ "profile_id": "f5b498968273bf40da2d01a7b1fac74ae0258110d8690fa273184e574d1ba1fa",
+ "run": "runs/guide/optdigits_cnn/experiment",
+ "schema": "stage1-counts-v1"
+}
